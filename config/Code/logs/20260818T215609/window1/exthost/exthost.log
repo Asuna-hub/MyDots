@@ -1,0 +1,12 @@
+2026-08-18 21:56:11.373 [info] Extension host with pid 14292 started
+2026-08-18 21:56:11.373 [info] Skipping acquiring lock for /home/asuna/.config/Code/User/workspaceStorage/b17c13a41d57bb34de6b4c123b364d9a.
+2026-08-18 21:56:11.468 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-08-18 21:56:11.515 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-08-18 21:56:11.541 [info] ExtensionService#_doActivateExtension sumneko.lua, startup: false, activationEvent: 'onLanguage:lua'
+2026-08-18 21:56:11.913 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-08-18 21:56:11.941 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-08-18 21:56:11.988 [info] Eager extensions activated
+2026-08-18 21:56:12.017 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-08-18 21:56:12.020 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-08-18 22:04:53.789 [info] Extension host terminating: received terminate message from renderer
+2026-08-18 22:04:53.810 [info] Extension host with pid 14292 exiting with code 0

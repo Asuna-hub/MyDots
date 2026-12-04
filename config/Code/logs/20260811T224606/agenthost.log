@@ -1,0 +1,54 @@
+2026-08-11 22:46:09.162 [info] Agent Host process started successfully
+2026-08-11 22:46:09.162 [error] CodeExpectedError: ENOPRO: No file system provider found for resource 'vscode-userdata:/home/asuna/.config/Code/User'
+    at Ss.withProvider (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:36782)
+    at async Ss.doWatch (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49601)
+    at async file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49291
+2026-08-11 22:46:09.162 [error] CodeExpectedError: ENOPRO: No file system provider found for resource 'vscode-userdata:/home/asuna/.config/Code/User/settings.json'
+    at Ss.withProvider (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:36782)
+    at async Ss.doWatch (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49601)
+    at async file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49291
+2026-08-11 22:46:09.176 [info] AgentService initialized
+2026-08-11 22:46:09.196 [info] Registering agent provider: copilotcli
+2026-08-11 22:46:09.199 [info] Registering agent provider: claude
+2026-08-11 22:46:09.270 [info] [WebSocketProtocol] Server listening on socket /tmp/vscode-ah-3d72353e4d1a/mqVeTQJXpcW7FpJM4A4ABQ.sock
+2026-08-11 22:46:09.299 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-08-11 22:46:09.311 [info] [ProtocolServer] Initialize: clientId=95358d78-3569-4034-aa50-3de895b22e7e, protocolVersions=[0.7.0, 0.6.0, 0.5.2, 0.5.1]
+2026-08-11 22:46:11.255 [info] [Copilot] Listing sessions...
+2026-08-11 22:46:11.256 [info] [Copilot] Starting CopilotClient...
+2026-08-11 22:46:11.271 [info] [Claude] SDK not downloaded yet; deferring session list until a session triggers the download
+2026-08-11 22:46:12.268 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-08-11 22:46:12.276 [info] [Copilot] Resolved CLI path: /usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-linux-x64/index.js
+2026-08-11 22:46:13.231 [info] [Copilot] CopilotClient started successfully
+2026-08-11 22:46:13.234 [info] [Copilot] Found 0 sessions
+2026-08-11 22:47:07.837 [info] [Copilot] Auth token updated
+2026-08-11 22:47:07.900 [info] [ClaudeProxyService] listening on http://127.0.0.1:37001
+2026-08-11 22:47:07.901 [info] [Claude] Auth token updated
+2026-08-11 22:47:10.833 [info] [Copilot] Listing models...
+2026-08-11 22:47:11.586 [error] CopilotApiError: CAPI models request failed: 403 Forbidden — forbidden: access denied
+
+    at gh (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:584:1414)
+    at Bi.models (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:584:2309)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async fc._fetchProxyModels (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:759:11611)
+    at async fc._refreshModels (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:759:10856) [Claude] Failed to refresh models
+2026-08-11 22:47:12.261 [warning] [Copilot] Failed to refresh models (attempt 1), retrying in 625ms Request models.list failed with message: 403 "forbidden: access denied\n"
+2026-08-11 22:47:12.887 [info] [Copilot] Listing models...
+2026-08-11 22:47:13.154 [warning] [Copilot] Failed to refresh models (attempt 2), retrying in 1619ms Request models.list failed with message: 403 "forbidden: access denied\n"
+2026-08-11 22:47:14.774 [info] [Copilot] Listing models...
+2026-08-11 22:47:14.954 [warning] [Copilot] Failed to refresh models (attempt 3), retrying in 3299ms Request models.list failed with message: 403 "forbidden: access denied\n"
+2026-08-11 22:47:18.256 [info] [Copilot] Listing models...
+2026-08-11 22:47:18.438 [warning] [Copilot] Failed to refresh models (attempt 4), retrying in 6667ms Request models.list failed with message: 403 "forbidden: access denied\n"
+2026-08-11 22:47:25.107 [info] [Copilot] Listing models...
+2026-08-11 22:47:25.711 [error] Error: Request models.list failed with message: 403 "forbidden: access denied\n"
+    at handleResponse (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:565:48)
+    at handleMessage (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:345:13)
+    at processMessageQueue (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:362:17)
+    at Immediate.<anonymous> (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:334:13)
+    at process.processImmediate (node:internal/timers:504:21) [Copilot] Failed to refresh models
+2026-08-11 22:49:44.177 [info] [ProtocolServer] Client disconnected: 95358d78-3569-4034-aa50-3de895b22e7e, subscriptions=1
+2026-08-11 22:49:44.979 [info] [ProtocolServer] Initialize: clientId=c11fe4f1-3c64-4726-a55e-d2afacc912ed, protocolVersions=[0.7.0, 0.6.0, 0.5.2, 0.5.1]
+2026-08-11 22:49:46.522 [info] [Copilot] Listing sessions...
+2026-08-11 22:49:46.524 [info] [Claude] SDK not downloaded yet; deferring session list until a session triggers the download
+2026-08-11 22:49:46.525 [info] [Copilot] Found 0 sessions
+2026-08-11 22:49:46.530 [info] [Copilot] Auth token unchanged
+2026-08-11 22:49:46.531 [info] [Claude] Auth token unchanged

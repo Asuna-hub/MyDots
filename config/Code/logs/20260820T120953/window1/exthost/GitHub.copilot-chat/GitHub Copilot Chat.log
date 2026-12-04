@@ -1,0 +1,126 @@
+2026-08-20 12:09:59.324 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-08-20 12:09:59.324 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-08-20 12:09:59.324 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-08-20 12:09:59.324 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-08-20 12:09:59.350 [info] Logged in as Asuna-hub
+2026-08-20 12:09:59.354 [info] Using the Electron fetcher.
+2026-08-20 12:09:59.617 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-08-20 12:09:59.901 [info] FetcherService: electron-fetch failed with status: 403 
+2026-08-20 12:09:59.955 [info] [CopilotCLI] OpenTelemetry enabled: exporter=file, source=github.copilot
+2026-08-20 12:10:00.059 [info] [CopilotCLIChatSessionContentProvider] listSessions took 108.00297799999953ms
+2026-08-20 12:10:00.092 [info] [CopilotCLI] MCP server started. Lock file: /home/asuna/.copilot/ide/434b6dae-1544-4a59-9b32-fcd70716c5c7.lock
+2026-08-20 12:10:00.092 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-r3a7N0/mcp.sock#%2Fmcp
+2026-08-20 12:10:00.102 [info] [CopilotCLIChatSessionContentProvider] listSessions took 0.7204130000000077ms
+2026-08-20 12:10:00.437 [info] FetcherService: node-fetch failed with status: 403 
+2026-08-20 12:10:00.825 [info] FetcherService: node-http failed with status: 403 Forbidden
+2026-08-20 12:10:00.828 [warning] Failed to get copilot token due to status 403 
+2026-08-20 12:10:00.828 [warning] Failed to get copilot token due to: At this time, Copilot is not available in your location. You are currently logged in as Asuna-hub.
+2026-08-20 12:10:00.840 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent identity change. Has token: false
+2026-08-20 12:10:00.842 [error] Error: Failed to get copilot token. reason: NotAuthorized
+	at goe._authShowWarnings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:19165)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async goe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:16686)
+	at async lbe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1380:9944)
+	at async QM.waitForChatEnabled (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1492:3076)
+	at async QM.run (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1492:2910)
+	at async $ne.askToUpgradeAuthPermissions (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1492:2387): Failed to get copilot token
+2026-08-20 12:10:00.842 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: NotAuthorized"
+2026-08-20 12:10:00.842 [info] [context keys] Setting context key: github.copilot.offline
+2026-08-20 12:10:00.842 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-08-20 12:10:00.842 [error] Error: Failed to get copilot token. reason: NotAuthorized
+	at goe._authShowWarnings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:19165)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async goe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:16686)
+	at async lbe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1380:9944)
+	at async lie._getToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9793)
+	at async r (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9074)
+	at async lie._registerEmbeddings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9571)
+	at async Promise.all (index 1)
+	at async Promise.allSettled (index 1)
+	at async _3.waitForActivationBlockers (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1161:7697)
+	at async /usr/share/code/resources/app/extensions/copilot/dist/extension.js:1161:8474
+	at async qCn (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1161:8342)
+	at async wy._activate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:544:16021)
+	at async wy._waitForDepsThenActivate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:544:15963)
+	at async wy._initialize (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:544:15330)
+2026-08-20 12:10:00.842 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-08-20 12:10:00.842 [error] Error: Failed to get copilot token. reason: NotAuthorized
+	at goe._authShowWarnings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:19165)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async goe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:16686)
+	at async lbe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1380:9944)
+	at async lie._getToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9793)
+	at async lie._provideLanguageModelChatInfo (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:3251)
+	at async ic.$provideLanguageModelChatInfo (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:546:42166)
+2026-08-20 12:10:00.842 [info] activationBlocker from 'conversationFeature' took for 1289ms
+2026-08-20 12:10:00.843 [info] activationBlocker from 'languageModelAccess' took for 1280ms
+2026-08-20 12:10:00.878 [info] ConversationFeature: BYOK models available
+2026-08-20 12:10:00.878 [info] ConversationFeature: Activating contributions
+2026-08-20 12:10:00.878 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-08-20 12:10:00.894 [info] Registering default platform agent...
+2026-08-20 12:10:00.908 [info] Logged in as Asuna-hub
+2026-08-20 12:10:01.126 [info] FetcherService: electron-fetch failed with status: 403 
+2026-08-20 12:10:01.166 [error] [CopilotCLISession] Failed to fetch models: Error: 403 "forbidden: access denied\n"
+2026-08-20 12:10:01.316 [error] [CopilotCLISession] Failed to fetch models: Error: 403 "forbidden: access denied\n"
+2026-08-20 12:10:01.338 [info] FetcherService: node-fetch failed with status: 403 
+2026-08-20 12:10:01.691 [info] FetcherService: node-http failed with status: 403 Forbidden
+2026-08-20 12:10:01.695 [warning] Failed to get copilot token due to status 403 
+2026-08-20 12:10:01.695 [warning] Failed to get copilot token due to: At this time, Copilot is not available in your location. You are currently logged in as Asuna-hub.
+2026-08-20 12:10:01.699 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: NotAuthorized"
+2026-08-20 12:10:01.699 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-08-20 12:10:01.699 [error] Error: Failed to get copilot token. reason: NotAuthorized
+	at goe._authShowWarnings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:19165)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async goe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:16686)
+	at async lbe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1380:9944)
+	at async lie._getToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9793)
+	at async r (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9074)
+2026-08-20 12:10:01.699 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-08-20 12:10:01.699 [error] Error: Failed to get copilot token. reason: NotAuthorized
+	at goe._authShowWarnings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:19165)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async goe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:16686)
+	at async lbe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1380:9944)
+	at async lie._getToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9793)
+	at async lie._provideLanguageModelChatInfo (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:3251)
+	at async ic.$provideLanguageModelChatInfo (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:546:42166)
+2026-08-20 12:10:01.715 [info] Logged in as Asuna-hub
+2026-08-20 12:10:01.922 [info] FetcherService: electron-fetch failed with status: 403 
+2026-08-20 12:10:02.105 [info] FetcherService: node-fetch failed with status: 403 
+2026-08-20 12:10:02.529 [info] FetcherService: node-http failed with status: 403 Forbidden
+2026-08-20 12:10:02.534 [warning] Failed to get copilot token due to status 403 
+2026-08-20 12:10:02.534 [warning] Failed to get copilot token due to: At this time, Copilot is not available in your location. You are currently logged in as Asuna-hub.
+2026-08-20 12:10:02.540 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-08-20 12:10:02.540 [error] Error: Failed to get copilot token. reason: NotAuthorized
+	at goe._authShowWarnings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:19165)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async goe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:16686)
+	at async lbe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1380:9944)
+	at async lie._getToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9793)
+	at async lie._provideLanguageModelChatInfo (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:3251)
+	at async ic.$provideLanguageModelChatInfo (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:546:42166)
+2026-08-20 12:10:02.540 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: NotAuthorized"
+2026-08-20 12:10:02.601 [info] Logged in as Asuna-hub
+2026-08-20 12:10:02.888 [info] FetcherService: electron-fetch failed with status: 403 
+2026-08-20 12:10:03.069 [info] FetcherService: node-fetch failed with status: 403 
+2026-08-20 12:10:03.465 [info] FetcherService: node-http failed with status: 403 Forbidden
+2026-08-20 12:10:03.468 [warning] Failed to get copilot token due to status 403 
+2026-08-20 12:10:03.468 [warning] Failed to get copilot token due to: At this time, Copilot is not available in your location. You are currently logged in as Asuna-hub.
+2026-08-20 12:10:03.473 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-08-20 12:10:03.473 [error] Error: Failed to get copilot token. reason: NotAuthorized
+	at goe._authShowWarnings (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:19165)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async goe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1723:16686)
+	at async lbe.getCopilotToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1380:9944)
+	at async lie._getToken (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:9793)
+	at async lie._provideLanguageModelChatInfo (/usr/share/code/resources/app/extensions/copilot/dist/extension.js:1690:3251)
+	at async ic.$provideLanguageModelChatInfo (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:546:42166)
+2026-08-20 12:10:03.473 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: NotAuthorized"
+2026-08-20 12:10:03.606 [info] [CopilotCLIChatSessionContentProvider] listSessions took 0.7275060000001758ms
+2026-08-20 12:10:04.783 [info] Logged in as Asuna-hub
+2026-08-20 12:10:04.966 [info] FetcherService: electron-fetch failed with status: 403 
+2026-08-20 12:10:05.184 [info] FetcherService: node-fetch failed with status: 403 
+2026-08-20 12:10:05.591 [info] FetcherService: node-http failed with status: 403 Forbidden
+2026-08-20 12:10:05.595 [warning] Failed to get copilot token due to status 403 
+2026-08-20 12:10:05.596 [warning] Failed to get copilot token due to: At this time, Copilot is not available in your location. You are currently logged in as Asuna-hub.
+2026-08-20 12:10:05.601 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: NotAuthorized"

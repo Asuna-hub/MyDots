@@ -1,0 +1,7 @@
+2026-08-18 21:56:17.531 [info] Getting Manifest... sumneko.lua
+2026-08-18 21:56:18.421 [info] Installing extension: sumneko.lua {"productVersion":{"version":"1.132.0","date":"2026-08-04T15:30:20Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/asuna/.vscode/extensions/extensions.json","path":"/home/asuna/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false}
+2026-08-18 21:56:24.136 [info] Extension signature verification result for sumneko.lua: Success. Internal Code: 0. Executed: true. Duration: 867ms.
+2026-08-18 21:56:25.634 [info] Extracted extension to file:///home/asuna/.vscode/extensions/sumneko.lua-3.19.1-linux-x64: sumneko.lua
+2026-08-18 21:56:25.715 [info] Renamed to /home/asuna/.vscode/extensions/sumneko.lua-3.19.1-linux-x64
+2026-08-18 21:56:25.733 [info] Marked extension as removed sumneko.lua-3.19.0-linux-x64
+2026-08-18 21:56:25.740 [info] Extension installed successfully: sumneko.lua vscode-userdata:/home/asuna/.vscode/extensions/extensions.json

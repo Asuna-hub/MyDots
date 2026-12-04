@@ -1,0 +1,18 @@
+2026-08-20 12:09:54.069 [info] StorageMainService: creating application shared storage
+2026-08-20 12:09:54.172 [info] [shared storage] Creating shared storage database at '/home/asuna/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-08-20 12:09:54.174 [info] [shared storage] Initializing fallback application storage (path: /home/asuna/.config/Code/User/globalStorage/state.vscdb)
+2026-08-20 12:09:54.184 [info] [shared storage] Fallback application storage initialized with 106 items
+2026-08-20 12:09:54.189 [info] update#setState idle
+2026-08-20 12:09:55.260 [info] AgentHostProcessManager: agent host started
+2026-08-20 12:10:03.117 [error] [AgentHost:stderr] (node:1498) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-08-20 12:10:24.190 [info] update#setState checking for updates
+2026-08-20 12:10:24.703 [info] update#setState available for download
+2026-08-20 12:58:51.705 [warning] [perf] profiling STARTED 030dd400-d13f-4bcd-a398-ab5df8d6b3f5
+2026-08-20 12:58:56.764 [warning] [perf] profiling DONE 030dd400-d13f-4bcd-a398-ab5df8d6b3f5
+2026-08-20 12:58:57.092 [warning] [perf] profiling STARTED 030dd400-d13f-4bcd-a398-ab5df8d6b3f5
+2026-08-20 12:59:02.121 [warning] [perf] profiling DONE 030dd400-d13f-4bcd-a398-ab5df8d6b3f5
+2026-08-20 12:59:02.404 [warning] [perf] profiling STARTED 030dd400-d13f-4bcd-a398-ab5df8d6b3f5
+2026-08-20 12:59:07.435 [warning] [perf] profiling DONE 030dd400-d13f-4bcd-a398-ab5df8d6b3f5
+2026-08-20 13:01:10.525 [info] Extension host with pid 1556 exited with code: 0, signal: unknown.

@@ -1,0 +1,29 @@
+2026-08-19 01:13:04.201 [info] Agent Host process started successfully
+2026-08-19 01:13:04.201 [error] CodeExpectedError: ENOPRO: No file system provider found for resource 'vscode-userdata:/home/asuna/.config/Code/User'
+    at Ss.withProvider (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:36782)
+    at async Ss.doWatch (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49601)
+    at async file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49291
+2026-08-19 01:13:04.201 [error] CodeExpectedError: ENOPRO: No file system provider found for resource 'vscode-userdata:/home/asuna/.config/Code/User/settings.json'
+    at Ss.withProvider (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:36782)
+    at async Ss.doWatch (file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49601)
+    at async file:///usr/share/code/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:877:49291
+2026-08-19 01:13:04.222 [info] AgentService initialized
+2026-08-19 01:13:04.241 [info] Registering agent provider: copilotcli
+2026-08-19 01:13:04.244 [info] Registering agent provider: claude
+2026-08-19 01:13:04.305 [info] [WebSocketProtocol] Server listening on socket /tmp/vscode-ah-3d72353e4d1a/lxvAGVffPEc5HCwXsEmYPQ.sock
+2026-08-19 01:13:04.343 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-08-19 01:13:04.362 [info] [ProtocolServer] Initialize: clientId=addc08ee-a8fd-4f36-a25f-1df5ac717c76, protocolVersions=[0.7.0, 0.6.0, 0.5.2, 0.5.1]
+2026-08-19 01:13:06.739 [info] [Copilot] Listing sessions...
+2026-08-19 01:13:06.740 [info] [Copilot] Starting CopilotClient...
+2026-08-19 01:13:06.748 [info] [Claude] SDK not downloaded yet; deferring session list until a session triggers the download
+2026-08-19 01:13:06.828 [info] [Copilot] Auth token updated
+2026-08-19 01:13:06.894 [info] [ClaudeProxyService] listening on http://127.0.0.1:35343
+2026-08-19 01:13:06.894 [info] [Claude] Auth token updated
+2026-08-19 01:13:07.754 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-08-19 01:13:07.762 [info] [Copilot] Resolved CLI path: /usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-linux-x64/index.js
+2026-08-19 01:13:08.492 [info] [Copilot] CopilotClient started successfully
+2026-08-19 01:13:08.494 [info] [Copilot] Found 0 sessions
+2026-08-19 01:13:10.406 [info] [Copilot] Listing models...
+2026-08-19 01:13:11.665 [info] [Claude] Models refreshed. Count: 0, 
+2026-08-19 01:13:12.746 [info] [Copilot] Found 1 models: Auto
+2026-08-19 01:20:25.902 [info] [ProtocolServer] Client disconnected: addc08ee-a8fd-4f36-a25f-1df5ac717c76, subscriptions=1

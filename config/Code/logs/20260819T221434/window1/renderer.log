@@ -1,0 +1,103 @@
+2026-08-19 22:14:35.419 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-08-19 22:14:35.781 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-08-19 22:14:35.958 [info] Started local extension host with pid 25849.
+2026-08-19 22:14:36.449 [info] [AgentHost:renderer] Protocol connection established; clientId=ab601d02-8e0c-4735-a478-ca90e3f755ce
+2026-08-19 22:14:36.847 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-19 22:14:38.157 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-19 22:14:38.883 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-08-19 22:14:39.242 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-08-19 22:14:39.325 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-08-19 22:14:39.540 [info] [perf] Render performance baseline is 32ms
+2026-08-19 22:14:39.590 [error] [Extension Host] (node:25849) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-08-19 22:14:40.891 [warning] [DefaultAccount] Managed settings fetch returned non-success status 404; falling back to local-only policy
+2026-08-19 22:14:43.157 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-19 22:15:03.657 [error] [Extension Host] (node:25849) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-08-19 22:15:04.300 [error] MainThreadChatAgents2#$updateAgent: No agent with handle 2 registered
+2026-08-19 22:15:04.712 [error] chatParticipant must be declared in package.json: claude-code
+2026-08-19 22:15:07.088 [warning] [DefaultAccount] Managed settings fetch returned non-success status 404; falling back to local-only policy
+2026-08-19 22:16:11.479 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'
+2026-08-19 22:16:11.479 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-08-19 22:16:11.480 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-08-19 22:16:12.155 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-08-19 22:16:12.327 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-08-19 22:16:12.350 [info] [AgentHost:renderer] Protocol connection established; clientId=642588c8-cca6-4eec-925d-206cb58bb2fc
+2026-08-19 22:16:12.354 [info] Started local extension host with pid 27725.
+2026-08-19 22:16:12.560 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-19 22:16:12.989 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-19 22:16:13.596 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-08-19 22:16:13.801 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-08-19 22:16:13.803 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-08-19 22:16:14.523 [error] [Extension Host] (node:27725) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-08-19 22:16:15.218 [info] [perf] Render performance baseline is 27ms
+2026-08-19 22:16:17.990 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-19 22:16:51.622 [error] [Extension Host] (node:27725) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-08-19 22:16:52.796 [error] MainThreadChatAgents2#$updateAgent: No agent with handle 2 registered
+2026-08-19 22:16:53.143 [error] chatParticipant must be declared in package.json: claude-code
+2026-08-19 22:16:55.317 [warning] [DefaultAccount] Managed settings fetch returned non-success status 404; falling back to local-only policy
+2026-08-19 22:17:01.390 [error] [Extension Host] Sending request failed.
+2026-08-19 22:17:01.414 [error] [Extension Host] Error: Unexpected SIGPIPE
+	at process.<anonymous> (file:///usr/share/code/resources/app/out/bootstrap-fork.js:407:1689)
+	at process.emit (node:events:509:28)
+2026-08-19 22:17:01.419 [error] [Extension Host] Sending request failed.
+2026-08-19 22:17:01.446 [error] [Extension Host] Sending request failed.
+2026-08-19 22:17:01.454 [error] [Extension Host] Sending request failed.
+2026-08-19 22:17:01.467 [error] [Extension Host] Sending request failed.
+2026-08-19 22:17:02.398 [error] An unknown error occurred. Please consult the log for more details.
+2026-08-19 22:18:35.517 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.132/commands/latest.txt
+2026-08-19 22:18:35.518 [error] [Extension Host] Response status: 404, status text: 
+2026-08-19 22:18:35.720 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.132/commands/core.json
+2026-08-19 22:18:35.720 [error] [Extension Host] Response status: 404, status text: 
+2026-08-19 22:19:02.463 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: onboarding.developerMode, onboarding.enabled, extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.agentHost.enabled, chat.agents.copilotCli.hideExtensionHost, chat.defaultToCopilotHarness, chat.agentHost.byokModels.enabled, chat.agentHost.claudeAgent.enabled, chat.agentHost.codexAgent.enabled, chat.agentHost.otel.captureContent, chat.agentHost.otel.dbSpanExporter.enabled, chat.agentHost.otel.enabled, chat.agentHost.otel.exporterType, chat.agentHost.otel.otlpEndpoint, chat.agentHost.otel.outfile, chat.agentHost.systemProxy.enabled, chat.promptTimeline.stickyHeader, sessions.promptTimeline.rail, chat.agentHost.agentDebugLog.enabled, chat.agentHost.agentDebugLog.maxEventsInMemory, chat.agentHost.ahpJsonlLoggingEnabled, chat.agentHost.copilot.toolSearch.deferThreshold, chat.agentHost.copilot.toolSearch.enabled, chat.agentHost.copilotSdk.logLevel, chat.agentHost.customTerminalTool.enabled, chat.agentHost.modelCapabilityOverrides, chat.agentHost.opus48Prompt.enabled, chat.agentHost.reasoningEffortOverride, chat.agentHost.sdkSandbox.enabled, chat.agents.claude.preferAgentHost, chat.agentsHandoffTip.mode, chat.artifacts.enabled, chat.artifacts.rules.byFilePath, chat.artifacts.rules.byMemoryFilePath, chat.artifacts.rules.byMimeType, chat.assistedPermissions.enabled, chat.autopilot.advanced.enabled, chat.autoReply, chat.byokUtilityModelDefault, chat.contextUsage.enabled, chat.customizations.promptMigration.enabled, chat.customizations.structuredPreview.enabled, chat.defaultConfiguration, chat.defaultModel, chat.editing.openChangedFileInDiffEditor, chat.editing.revealNextChangeOnResolve, chat.experimental.collectInstructionsInExtension, chat.experimental.incrementalRendering.animationStyle, chat.experimental.incrementalRendering.buffering, chat.experimental.incrementalRendering.enabled, chat.experimental.permissionsSandboxToggle.enabled, chat.experimental.sessionArchiveActionWording, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.growthNotification.enabled, chat.newSession.defaultMode, chat.permissions.default, chat.pluginLocations, chat.plugins.enabled, chat.plugins.enabledPlugins, chat.plugins.marketplaces, chat.plugins.strictMarketplaces, chat.progressBorder.enabled, chat.sessionSync.enabled, chat.sessionSync.excludeRepositories, chat.subagents.allowInvocationsFromSubagents, chat.subagents.useRichRendering, chat.titleBar.openInAgentsWindow.enabled, chat.titleBar.signIn.enabled, chat.tools.riskAssessment.model, chat.turnStatusPills, chat.upvoteAnimation, chat.useClaudeHooks, chat.useCustomizationsInParentRepositories, chat.utilityModel, chat.utilitySmallModel, chat.verbose, dictation.enabled, dictation.experimental.llmCleanup, dictation.model, dictation.showTranscript, agents.voice.agentProgress, agents.voice.enabled, agents.voice.handsFree, agents.voice.language, agents.voice.liveTranscript, agents.voice.showTranscript, agents.voice.speakResponses, agents.voice.turn.silenceMs, agents.voice.turn.stopPhrases, agents.voice.voice, imageCarousel.chat.enabled, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired, issueReporter.wizard.enabled, issueReporter.wizard.fullWorkspaceScan
+2026-08-19 22:19:05.981 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.132/settings/latest.txt
+2026-08-19 22:19:05.982 [error] [Extension Host] Response status: 404, status text: 
+2026-08-19 22:19:06.605 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.132/settings/core.json
+2026-08-19 22:19:06.605 [error] [Extension Host] Response status: 404, status text: 
+2026-08-19 22:19:06.970 [error] [Extension Host] Sending request failed.
+2026-08-19 22:19:06.977 [error] [Extension Host] Sending request failed.
+2026-08-19 22:19:07.011 [error] [Extension Host] Sending request failed.
+2026-08-19 22:19:07.022 [error] [Extension Host] Sending request failed.
+2026-08-19 22:19:07.038 [error] [Extension Host] Sending request failed.
+2026-08-19 22:19:07.962 [error] An unknown error occurred. Please consult the log for more details.
+2026-08-19 22:19:17.562 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: onboarding.developerMode, onboarding.enabled, extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.agentHost.enabled, chat.agents.copilotCli.hideExtensionHost, chat.defaultToCopilotHarness, chat.agentHost.byokModels.enabled, chat.agentHost.claudeAgent.enabled, chat.agentHost.codexAgent.enabled, chat.agentHost.otel.captureContent, chat.agentHost.otel.dbSpanExporter.enabled, chat.agentHost.otel.enabled, chat.agentHost.otel.exporterType, chat.agentHost.otel.otlpEndpoint, chat.agentHost.otel.outfile, chat.agentHost.systemProxy.enabled, chat.promptTimeline.stickyHeader, sessions.promptTimeline.rail, chat.agentHost.agentDebugLog.enabled, chat.agentHost.agentDebugLog.maxEventsInMemory, chat.agentHost.ahpJsonlLoggingEnabled, chat.agentHost.copilot.toolSearch.deferThreshold, chat.agentHost.copilot.toolSearch.enabled, chat.agentHost.copilotSdk.logLevel, chat.agentHost.customTerminalTool.enabled, chat.agentHost.modelCapabilityOverrides, chat.agentHost.opus48Prompt.enabled, chat.agentHost.reasoningEffortOverride, chat.agentHost.sdkSandbox.enabled, chat.agents.claude.preferAgentHost, chat.agentsHandoffTip.mode, chat.artifacts.enabled, chat.artifacts.rules.byFilePath, chat.artifacts.rules.byMemoryFilePath, chat.artifacts.rules.byMimeType, chat.assistedPermissions.enabled, chat.autopilot.advanced.enabled, chat.autoReply, chat.byokUtilityModelDefault, chat.contextUsage.enabled, chat.customizations.promptMigration.enabled, chat.customizations.structuredPreview.enabled, chat.defaultConfiguration, chat.defaultModel, chat.editing.openChangedFileInDiffEditor, chat.editing.revealNextChangeOnResolve, chat.experimental.collectInstructionsInExtension, chat.experimental.incrementalRendering.animationStyle, chat.experimental.incrementalRendering.buffering, chat.experimental.incrementalRendering.enabled, chat.experimental.permissionsSandboxToggle.enabled, chat.experimental.sessionArchiveActionWording, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.growthNotification.enabled, chat.newSession.defaultMode, chat.permissions.default, chat.pluginLocations, chat.plugins.enabled, chat.plugins.enabledPlugins, chat.plugins.marketplaces, chat.plugins.strictMarketplaces, chat.progressBorder.enabled, chat.sessionSync.enabled, chat.sessionSync.excludeRepositories, chat.subagents.allowInvocationsFromSubagents, chat.subagents.useRichRendering, chat.titleBar.openInAgentsWindow.enabled, chat.titleBar.signIn.enabled, chat.tools.riskAssessment.model, chat.turnStatusPills, chat.upvoteAnimation, chat.useClaudeHooks, chat.useCustomizationsInParentRepositories, chat.utilityModel, chat.utilitySmallModel, chat.verbose, dictation.enabled, dictation.experimental.llmCleanup, dictation.model, dictation.showTranscript, agents.voice.agentProgress, agents.voice.enabled, agents.voice.handsFree, agents.voice.language, agents.voice.liveTranscript, agents.voice.showTranscript, agents.voice.speakResponses, agents.voice.turn.silenceMs, agents.voice.turn.stopPhrases, agents.voice.voice, imageCarousel.chat.enabled, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired, issueReporter.wizard.enabled, issueReporter.wizard.fullWorkspaceScan
+2026-08-19 22:22:20.954 [warning] [DefaultAccount] Managed settings fetch returned non-success status 404; falling back to local-only policy
+2026-08-19 22:26:45.493 [error] Make sure the ref is set before accessing the element. Maybe wrong initialization order?: Error: Make sure the ref is set before accessing the element. Maybe wrong initialization order?
+    at l.get (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:439:24258)
+    at zte.triggerAnimation (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:990:120843)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:990:123144
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:26242
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:26143
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:26053
+    at dU._runFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:9361)
+    at dU._run (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:6694)
+    at dU.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:7325)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at Y0.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:434:110609)
+    at YN.set (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:2882)
+    at new EMe (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:990:122661)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2139:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2139:1440)
+    at RS._computeFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:997:854)
+    at RS._recompute (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:13168)
+    at RS.get (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:12502)
+    at RS.reportChanges (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:497)
+    at hTt.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:22977)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at RS.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at y_e.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:435:14169)
+    at Y0.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:434:110609)
+    at Ri (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:434:109809)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:983:23024
+    at async sMe.trigger (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:983:51897)
+2026-08-19 22:51:41.652 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'
+2026-08-19 22:51:41.653 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-08-19 22:51:41.654 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'

@@ -1,0 +1,213 @@
+2026-08-19 22:14:37.066 [info] Extension host with pid 25849 started
+2026-08-19 22:14:37.066 [info] Skipping acquiring lock for /home/asuna/.config/Code/User/workspaceStorage/b17c13a41d57bb34de6b4c123b364d9a.
+2026-08-19 22:14:37.248 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-08-19 22:14:37.281 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-08-19 22:14:37.303 [info] ExtensionService#_doActivateExtension sumneko.lua, startup: false, activationEvent: 'onLanguage:lua'
+2026-08-19 22:14:37.810 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-08-19 22:14:37.928 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-08-19 22:14:38.019 [info] Eager extensions activated
+2026-08-19 22:14:38.020 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-08-19 22:14:38.024 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-08-19 22:15:02.649 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-08-19 22:15:02.793 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2026-08-19 22:15:03.807 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-08-19 22:15:04.700 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at $1t.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1078:24389)
+2026-08-19 22:16:11.459 [info] Extension host terminating: received terminate message from renderer
+2026-08-19 22:16:11.513 [info] Extension host with pid 25849 exiting with code 0
+2026-08-19 22:16:13.184 [info] Extension host with pid 27725 started
+2026-08-19 22:16:13.185 [info] Skipping acquiring lock for /home/asuna/.config/Code/User/workspaceStorage/6a45978b236cde1de8d8c3051ebc77de.
+2026-08-19 22:16:13.234 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-08-19 22:16:13.267 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-08-19 22:16:13.341 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-08-19 22:16:13.382 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-08-19 22:16:13.424 [info] Eager extensions activated
+2026-08-19 22:16:13.459 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-08-19 22:16:13.463 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-08-19 22:16:50.657 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-08-19 22:16:50.804 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2026-08-19 22:16:51.621 [info] ExtensionService#_doActivateExtension theqtcompany.qt-core, startup: false, activationEvent: 'onLanguage:qml', root cause: theqtcompany.qt-qml
+2026-08-19 22:16:52.035 [info] ExtensionService#_doActivateExtension theqtcompany.qt-qml, startup: false, activationEvent: 'onLanguage:qml'
+2026-08-19 22:16:52.159 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-08-19 22:16:52.193 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-19 22:16:52.201 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-19 22:16:52.267 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-19 22:16:53.136 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at $1t.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1078:24389)
+2026-08-19 22:17:02.391 [error] Error: write EPIPE
+	at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+	at writeGeneric (node:internal/stream_base_commons:150:3)
+	at Socket._writeGeneric (node:net:1026:11)
+	at Socket._write (node:net:1038:8)
+	at writeOrBuffer (node:internal/streams/writable:570:12)
+	at _write (node:internal/streams/writable:499:10)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:17:02.393 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:17:02.409 [error] Error: Cannot call write after a stream was destroyed
+	at _write (node:internal/streams/writable:489:11)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:17:02.410 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:17:02.425 [error] Error: write EPIPE
+	at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+	at writeGeneric (node:internal/stream_base_commons:150:3)
+	at Socket._writeGeneric (node:net:1026:11)
+	at Socket._write (node:net:1038:8)
+	at writeOrBuffer (node:internal/streams/writable:570:12)
+	at _write (node:internal/streams/writable:499:10)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:17:02.426 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:17:02.439 [error] Error: Cannot call write after a stream was destroyed
+	at _write (node:internal/streams/writable:489:11)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:17:02.440 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:17:02.456 [error] Error: write EPIPE
+	at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+	at writeGeneric (node:internal/stream_base_commons:150:3)
+	at Socket._writeGeneric (node:net:1026:11)
+	at Socket._write (node:net:1038:8)
+	at writeOrBuffer (node:internal/streams/writable:570:12)
+	at _write (node:internal/streams/writable:499:10)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:17:02.457 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:19:07.959 [error] Error: Cannot call write after a stream was destroyed
+	at _write (node:internal/streams/writable:489:11)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:19:07.961 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:19:07.974 [error] Error: write EPIPE
+	at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+	at writeGeneric (node:internal/stream_base_commons:150:3)
+	at Socket._writeGeneric (node:net:1026:11)
+	at Socket._write (node:net:1038:8)
+	at writeOrBuffer (node:internal/streams/writable:570:12)
+	at _write (node:internal/streams/writable:499:10)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:19:07.975 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:19:07.993 [error] Error: Cannot call write after a stream was destroyed
+	at _write (node:internal/streams/writable:489:11)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:19:07.993 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:19:08.013 [error] Error: write EPIPE
+	at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+	at writeGeneric (node:internal/stream_base_commons:150:3)
+	at Socket._writeGeneric (node:net:1026:11)
+	at Socket._write (node:net:1038:8)
+	at writeOrBuffer (node:internal/streams/writable:570:12)
+	at _write (node:internal/streams/writable:499:10)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:19:08.014 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:19:08.037 [error] Error: Cannot call write after a stream was destroyed
+	at _write (node:internal/streams/writable:489:11)
+	at Writable.write (node:internal/streams/writable:508:10)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14182
+	at new Promise (<anonymous>)
+	at mL.write (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:84:14103)
+	at $0.doWrite (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1627)
+	at /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:56:1526
+2026-08-19 22:19:08.038 [error] Error: Client is not running and can't be stopped. It's current state is: starting
+	at kF.shutdown (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8500)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:8079)
+	at kF.stop (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:97:31098)
+	at kF.doInitialize (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:7904)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async kF.start (/home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0/out/extension.js:94:4473)
+2026-08-19 22:51:41.625 [info] Extension host terminating: received terminate message from renderer
+2026-08-19 22:51:41.707 [info] Extension host with pid 27725 exiting with code 0

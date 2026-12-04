@@ -1,0 +1,12 @@
+2026-08-19 22:15:02.501 [info] Getting Manifest... theqtcompany.qt-qml
+2026-08-19 22:15:02.932 [info] Installing extension: theqtcompany.qt-qml {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/asuna/.vscode/extensions/extensions.json","path":"/home/asuna/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.132.0","date":"2026-08-04T15:30:20Z"}}
+2026-08-19 22:15:04.357 [info] Getting Manifest... theqtcompany.qt-core
+2026-08-19 22:15:04.974 [info] Installing extension: theqtcompany.qt-core {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/asuna/.vscode/extensions/extensions.json","path":"/home/asuna/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.132.0","date":"2026-08-04T15:30:20Z"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-08-19 22:15:06.749 [info] Extension signature verification result for theqtcompany.qt-qml: Success. Internal Code: 0. Executed: true. Duration: 1067ms.
+2026-08-19 22:15:06.802 [info] Extracted extension to file:///home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0: theqtcompany.qt-qml
+2026-08-19 22:15:06.807 [info] Renamed to /home/asuna/.vscode/extensions/theqtcompany.qt-qml-1.14.0
+2026-08-19 22:15:10.639 [info] Extension signature verification result for theqtcompany.qt-core: Success. Internal Code: 0. Executed: true. Duration: 856ms.
+2026-08-19 22:15:11.136 [info] Extracted extension to file:///home/asuna/.vscode/extensions/theqtcompany.qt-core-1.14.0: theqtcompany.qt-core
+2026-08-19 22:15:11.144 [info] Renamed to /home/asuna/.vscode/extensions/theqtcompany.qt-core-1.14.0
+2026-08-19 22:15:11.162 [info] Extension installed successfully: theqtcompany.qt-qml vscode-userdata:/home/asuna/.vscode/extensions/extensions.json
+2026-08-19 22:15:11.162 [info] Extension installed successfully: theqtcompany.qt-core vscode-userdata:/home/asuna/.vscode/extensions/extensions.json

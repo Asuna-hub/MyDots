@@ -1,0 +1,63 @@
+2026-08-20 12:09:55.231 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-08-20 12:09:55.646 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-08-20 12:09:56.015 [info] Started local extension host with pid 1556.
+2026-08-20 12:09:56.232 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-20 12:09:56.582 [info] [AgentHost:renderer] Protocol connection established; clientId=b7c2fc3c-edfc-4655-a02c-b974dbf19530
+2026-08-20 12:09:57.606 [error] [Extension Host] (node:1556) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-08-20 12:09:57.755 [error] [Extension Host] Sending request failed.
+2026-08-20 12:09:57.757 [error] [Extension Host] Error: Unexpected SIGPIPE
+	at process.<anonymous> (file:///usr/share/code/resources/app/out/bootstrap-fork.js:407:1689)
+	at process.emit (node:events:509:28)
+2026-08-20 12:09:57.758 [error] [Extension Host] Sending request failed.
+2026-08-20 12:09:57.762 [error] [Extension Host] Sending request failed.
+2026-08-20 12:09:57.764 [error] [Extension Host] Sending request failed.
+2026-08-20 12:09:57.767 [error] [Extension Host] Sending request failed.
+2026-08-20 12:09:58.045 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-20 12:09:59.049 [error] [Extension Host] (node:1556) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-08-20 12:09:59.088 [error] An unknown error occurred. Please consult the log for more details.
+2026-08-20 12:09:59.618 [error] MainThreadChatAgents2#$updateAgent: No agent with handle 2 registered
+2026-08-20 12:10:00.014 [error] chatParticipant must be declared in package.json: claude-code
+2026-08-20 12:10:00.311 [warning] [DefaultAccount] Managed settings fetch returned non-success status 404; falling back to local-only policy
+2026-08-20 12:10:00.847 [warning] [LM] No provider registered for vendor anthropic
+2026-08-20 12:10:00.848 [warning] [LM] No provider registered for vendor anthropic
+2026-08-20 12:10:00.849 [warning] [LM] No provider registered for vendor anthropic
+2026-08-20 12:10:00.849 [warning] [LM] No provider registered for vendor xai
+2026-08-20 12:10:00.850 [warning] [LM] No provider registered for vendor xai
+2026-08-20 12:10:00.850 [warning] [LM] No provider registered for vendor xai
+2026-08-20 12:10:00.851 [warning] [LM] No provider registered for vendor gemini
+2026-08-20 12:10:00.852 [warning] [LM] No provider registered for vendor gemini
+2026-08-20 12:10:00.852 [warning] [LM] No provider registered for vendor gemini
+2026-08-20 12:10:00.853 [warning] [LM] No provider registered for vendor openrouter
+2026-08-20 12:10:00.853 [warning] [LM] No provider registered for vendor openrouter
+2026-08-20 12:10:00.854 [warning] [LM] No provider registered for vendor openrouter
+2026-08-20 12:10:00.854 [warning] [LM] No provider registered for vendor openai
+2026-08-20 12:10:00.854 [warning] [LM] No provider registered for vendor openai
+2026-08-20 12:10:00.855 [warning] [LM] No provider registered for vendor openai
+2026-08-20 12:10:00.855 [warning] [LM] No provider registered for vendor ollama
+2026-08-20 12:10:00.856 [warning] [LM] No provider registered for vendor ollama
+2026-08-20 12:10:00.856 [warning] [LM] No provider registered for vendor ollama
+2026-08-20 12:10:00.857 [warning] [LM] No provider registered for vendor customoai
+2026-08-20 12:10:00.857 [warning] [LM] No provider registered for vendor customoai
+2026-08-20 12:10:00.857 [warning] [LM] No provider registered for vendor customoai
+2026-08-20 12:10:00.858 [warning] [LM] No provider registered for vendor customendpoint
+2026-08-20 12:10:00.858 [warning] [LM] No provider registered for vendor customendpoint
+2026-08-20 12:10:00.859 [warning] [LM] No provider registered for vendor customendpoint
+2026-08-20 12:10:00.859 [warning] [LM] No provider registered for vendor azure
+2026-08-20 12:10:00.860 [warning] [LM] No provider registered for vendor azure
+2026-08-20 12:10:00.860 [warning] [LM] No provider registered for vendor azure
+2026-08-20 12:10:02.710 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-08-20 12:10:03.091 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-20 12:10:03.393 [info] [perf] Render performance baseline is 24ms
+2026-08-20 12:10:05.787 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-08-20 12:10:05.803 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-08-20 12:10:09.311 [error] [Extension Host] Sending request failed.
+2026-08-20 12:10:09.350 [error] [Extension Host] Sending request failed.
+2026-08-20 12:10:09.367 [error] [Extension Host] Sending request failed.
+2026-08-20 12:10:09.371 [error] [Extension Host] Sending request failed.
+2026-08-20 12:10:09.379 [error] [Extension Host] Sending request failed.
+2026-08-20 12:10:10.305 [error] An unknown error occurred. Please consult the log for more details.
+2026-08-20 12:58:50.517 [warning] [perf] Renderer reported VERY LONG TASK (2210ms), starting profiling session '030dd400-d13f-4bcd-a398-ab5df8d6b3f5'
+2026-08-20 13:01:10.509 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'
+2026-08-20 13:01:10.509 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-08-20 13:01:10.510 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'

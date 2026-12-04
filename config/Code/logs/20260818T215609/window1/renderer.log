@@ -1,0 +1,15 @@
+2026-08-18 21:56:09.979 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-08-18 21:56:10.313 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-08-18 21:56:10.537 [info] Started local extension host with pid 14292.
+2026-08-18 21:56:10.618 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-18 21:56:10.977 [info] [AgentHost:renderer] Protocol connection established; clientId=b56bcdb9-8436-4560-a170-b59984dc67fc
+2026-08-18 21:56:11.700 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-18 21:56:12.186 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-08-18 21:56:12.444 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-08-18 21:56:12.448 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-08-18 21:56:13.830 [info] [perf] Render performance baseline is 29ms
+2026-08-18 21:56:15.744 [error] [Extension Host] (node:14292) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-08-18 21:56:16.470 [info] Auto updating outdated extensions. sumneko.lua
+2026-08-18 21:56:16.696 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-18 21:56:16.878 [warning] [DefaultAccount] Managed settings fetch returned non-success status 404; falling back to local-only policy

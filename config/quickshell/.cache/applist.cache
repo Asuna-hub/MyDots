@@ -1,0 +1,22 @@
+About Xfce|/usr/share/icons/Papirus/128x128/apps/org.xfce.about.svg|xfce4-about|false|xfce4-about.desktop
+Advanced Network Configuration|/usr/share/icons/Papirus/128x128/apps/preferences-system-network.svg|nm-connection-editor|false|nm-connection-editor.desktop
+btop++|/usr/share/icons/Papirus/128x128/apps/btop.svg|btop|true|btop.desktop
+Bulk Rename|/usr/share/icons/Papirus/128x128/apps/org.xfce.thunar.svg|thunar --bulk-rename|false|thunar-bulk-rename.desktop
+Dolphin|/usr/share/icons/Papirus/128x128/apps/org.kde.dolphin.svg|dolphin||org.kde.dolphin.desktop
+Firefox|/usr/share/icons/Papirus/128x128/apps/firefox.svg|/usr/lib/firefox/firefox|false|firefox.desktop
+GTK Settings|/usr/share/pixmaps/nwg-look.svg|nwg-look||nwg-look.desktop
+Hardware Locality lstopo|/usr/share/icons/Papirus/128x128/apps/hwloc.svg|lstopo|false|lstopo.desktop
+Htop|/usr/share/icons/Papirus/128x128/apps/htop.svg|htop|true|htop.desktop
+kitty|/usr/share/icons/Papirus/128x128/apps/kitty.svg|kitty||kitty.desktop
+Neovim|/usr/share/icons/Papirus/128x128/apps/nvim.svg|nvim|true|nvim.desktop
+Qt6 Settings|/usr/share/icons/Papirus/128x128/apps/preferences-desktop-theme.svg|qt6ct|false|qt6ct.desktop
+Rofi|/usr/share/icons/hicolor/scalable/apps/rofi.svg|rofi -show|false|rofi.desktop
+Rofi Theme Selector|/usr/share/icons/hicolor/scalable/apps/rofi.svg|rofi-theme-selector|false|rofi-theme-selector.desktop
+Sota Connect|/usr/share/icons/hicolor/128x128/apps/org.interhive.sota.connect.png|/usr/bin/sotavpn|false|org.interhive.sota.connect.desktop
+Spotify (Launcher)|/usr/share/icons/hicolor/128x128/apps/spotify-launcher.png|spotify-launcher|false|spotify-launcher.desktop
+Telegram|/usr/share/icons/Papirus/128x128/apps/org.telegram.desktop.svg|Telegram --|false|org.telegram.desktop.desktop
+Thunar File Manager|/usr/share/icons/Papirus/128x128/apps/org.xfce.thunar.svg|thunar|false|thunar.desktop
+uuctl|/usr/share/icons/Papirus/128x128/apps/applications-system.svg|uuctl|false|uuctl.desktop
+Vim|/usr/share/icons/Papirus/128x128/apps/gvim.svg|vim|true|vim.desktop
+Visual Studio Code|/usr/share/icons/Papirus/128x128/apps/vscode.svg|code||code.desktop
+VSCodium|/usr/share/icons/Papirus/128x128/apps/vscodium.svg|/usr/bin/codium||codium.desktop

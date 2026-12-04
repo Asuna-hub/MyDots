@@ -1,0 +1,9 @@
+2026-08-11 22:52:44.672 [info] read schema from vscode: vscode://schemas/settings/folder
+2026-08-11 22:52:44.829 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-08-11 22:52:44.830 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-08-11 22:52:44.831 [info] read schema from vscode: vscode://schemas/textmate-colors
+2026-08-11 22:52:44.831 [info] read schema from vscode: vscode://schemas/token-styling
+2026-08-11 22:52:44.836 [info] read schema from vscode: vscode://schemas/launch
+2026-08-11 22:52:44.955 [info] schema change detected vscode://schemas/settings/folder
+2026-08-11 22:52:44.958 [info] read schema from vscode: vscode://schemas/settings/folder
+2026-08-11 22:52:48.756 [info] schema change detected vscode://schemas/settings/folder

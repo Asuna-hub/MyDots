@@ -1,0 +1,9 @@
+2026-08-11 22:46:09.491 [info] Started initializing default profile extensions in extensions installation folder. file:///home/asuna/.vscode/extensions
+2026-08-11 22:46:09.565 [warning] Failed to create default profile extensions manifest in extensions installation folder. file:///home/asuna/.vscode/extensions Unable to create file 'vscode-userdata:/home/asuna/.vscode/extensions/extensions.json' that already exists when overwrite flag is not set
+2026-08-11 22:46:09.565 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/asuna/.vscode/extensions
+2026-08-11 22:50:32.326 [info] Getting Manifest... sumneko.lua
+2026-08-11 22:50:32.905 [info] Installing extension: sumneko.lua {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/asuna/.vscode/extensions/extensions.json","path":"/home/asuna/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.132.0","date":"2026-08-04T15:30:20Z"}}
+2026-08-11 22:50:37.220 [info] Extension signature verification result for sumneko.lua: Success. Internal Code: 0. Executed: true. Duration: 1809ms.
+2026-08-11 22:50:39.163 [info] Extracted extension to file:///home/asuna/.vscode/extensions/sumneko.lua-3.19.0-linux-x64: sumneko.lua
+2026-08-11 22:50:39.270 [info] Renamed to /home/asuna/.vscode/extensions/sumneko.lua-3.19.0-linux-x64
+2026-08-11 22:50:39.299 [info] Extension installed successfully: sumneko.lua vscode-userdata:/home/asuna/.vscode/extensions/extensions.json

@@ -1,0 +1,12 @@
+2026-08-18 21:56:09.169 [info] StorageMainService: creating application shared storage
+2026-08-18 21:56:09.269 [info] [shared storage] Creating shared storage database at '/home/asuna/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-08-18 21:56:09.270 [info] [shared storage] Initializing fallback application storage (path: /home/asuna/.config/Code/User/globalStorage/state.vscdb)
+2026-08-18 21:56:09.281 [info] [shared storage] Fallback application storage initialized with 97 items
+2026-08-18 21:56:09.292 [info] update#setState idle
+2026-08-18 21:56:10.009 [info] AgentHostProcessManager: agent host started
+2026-08-18 21:56:12.452 [error] [AgentHost:stderr] (node:14269) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-08-18 21:56:39.293 [info] update#setState checking for updates
+2026-08-18 21:56:39.521 [info] update#setState available for download
+2026-08-18 22:04:53.812 [info] Extension host with pid 14292 exited with code: 0, signal: unknown.

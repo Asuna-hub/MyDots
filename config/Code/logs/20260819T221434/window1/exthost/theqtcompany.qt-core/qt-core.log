@@ -1,0 +1,18 @@
+2026-08-19 22:16:52.486 [info] [extension] Activating theqtcompany.qt-core
+2026-08-19 22:16:52.486 [info] [project] Creating project:"/home/asuna/.config/quickshell"
+2026-08-19 22:16:52.486 [info] [vcpkg] vcpkg is not installed
+2026-08-19 22:16:52.486 [info] [qtpaths] Found qmake in PATH: /usr/bin/qmake
+2026-08-19 22:16:52.486 [warning] [api] Cannot determine target architecture for /usr/bin/qmake
+2026-08-19 22:16:52.487 [warning] [api] Cannot determine target architectures for /usr/bin/qmake
+2026-08-19 22:16:52.487 [info] [qtpaths] Added /usr/bin/qmake to the settings with name: Qt-5.15.19-linux-g++-x86_64_from_PATH
+2026-08-19 22:16:52.487 [info] [qtpaths] additionalQtPaths not found in the settings
+2026-08-19 22:16:52.487 [info] [qtpaths] Adding /usr/bin/qmake to the settings
+2026-08-19 22:16:52.487 [info] [installation-root] Additional Qt Paths updated: [{"name":"Qt-5.15.19-linux-g++-x86_64_from_PATH","path":"/usr/bin/qmake","isVCPKG":false}]
+2026-08-19 22:16:52.487 [info] [installation-root] Notifying coreAPI with message: [global]: additionalQtPaths
+2026-08-19 22:16:52.487 [info] [project] Setting Qt installation root for /home/asuna/.config/quickshell to: 
+2026-08-19 22:16:52.487 [info] [project] Setting additional Qt paths for /home/asuna/.config/quickshell to: 
+2026-08-19 22:16:52.487 [info] [project] Config values initialized for:/home/asuna/.config/quickshell
+2026-08-19 22:16:52.487 [info] [installation-root] Additional Qt Paths updated: [{"name":"Qt-5.15.19-linux-g++-x86_64_from_PATH","path":"/usr/bin/qmake","isVCPKG":false}]
+2026-08-19 22:16:52.487 [info] [installation-root] Notifying coreAPI with message: [global]: additionalQtPaths
+2026-08-19 22:51:41.705 [info] [extension] Deactivating qt-core
+2026-08-19 22:51:41.705 [info] [project] Disposing project:/home/asuna/.config/quickshell

@@ -1,0 +1,822 @@
+2026-08-19 22:15:03.883 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-08-19 22:15:03.884 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-08-19 22:15:03.884 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-08-19 22:15:03.884 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-08-19 22:15:03.927 [info] Logged in as Asuna-hub
+2026-08-19 22:15:03.931 [info] Using the Electron fetcher.
+2026-08-19 22:15:04.299 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-08-19 22:15:04.621 [info] [CopilotCLI] OpenTelemetry enabled: exporter=file, source=github.copilot
+2026-08-19 22:15:04.792 [info] Got Copilot token for Asuna-hub
+2026-08-19 22:15:04.792 [info] Copilot Chat: 0.60.0, VS Code: 1.132.0
+2026-08-19 22:15:04.884 [info] copilot token sku: free_educational_quota
+2026-08-19 22:15:04.884 [info] ConversationFeature: Activating contributions
+2026-08-19 22:15:04.884 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-08-19 22:15:04.902 [info] Registering default platform agent...
+2026-08-19 22:15:04.909 [info] copilot token sku: free_educational_quota
+2026-08-19 22:15:04.912 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:15:04.912 [info] copilot token sku: free_educational_quota
+2026-08-19 22:15:04.912 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:15:04.913 [info] copilot token sku: free_educational_quota
+2026-08-19 22:15:04.913 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:15:04.913 [info] copilot token sku: free_educational_quota
+2026-08-19 22:15:04.913 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:15:04.913 [info] copilot token sku: free_educational_quota
+2026-08-19 22:15:04.913 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:15:04.915 [info] activationBlocker from 'conversationFeature' took for 680ms
+2026-08-19 22:15:04.920 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent identity change. Has token: true
+2026-08-19 22:15:04.920 [info] copilot token sku: free_educational_quota
+2026-08-19 22:15:04.923 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-08-19 22:15:04.923 [info] BYOK: fetching known models list
+2026-08-19 22:15:04.923 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-08-19 22:15:04.946 [info] activationBlocker from 'languageModelAccess' took for 700ms
+2026-08-19 22:15:04.979 [info] [CopilotCLIChatSessionContentProvider] listSessions took 362.0526839999984ms
+2026-08-19 22:15:04.998 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-08-19 22:15:05.012 [info] [CopilotCLIChatSessionContentProvider] listSessions took 16.784224999999424ms
+2026-08-19 22:15:05.039 [info] [CopilotCLI] MCP server started. Lock file: /home/asuna/.copilot/ide/881bb400-d826-4558-be58-b894ec6306a0.lock
+2026-08-19 22:15:05.039 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-eDBeJ9/mcp.sock#%2Fmcp
+2026-08-19 22:15:05.040 [info] [CopilotCLIChatSessionContentProvider] listSessions took 1.2837770000005548ms
+2026-08-19 22:15:05.273 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-08-19 22:15:05.277 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-08-19 22:15:05.282 [error] Failed to create database. Falling back to in-memory db: Error: unable to open database file
+2026-08-19 22:15:05.682 [info] Fetched model metadata in 1421ms d9e43fe1-524c-4874-bdd8-42e7e2a13156
+2026-08-19 22:15:05.905 [info] Latest entry: ccreq:latest.copilotmd
+2026-08-19 22:15:05.907 [info] ccreq:b7372cf5.copilotmd | markdown
+2026-08-19 22:15:06.372 [info] ConversationFeature: BYOK models available
+2026-08-19 22:15:06.372 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:52.451 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-08-19 22:16:52.451 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-08-19 22:16:52.451 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-08-19 22:16:52.451 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-08-19 22:16:52.545 [info] Logged in as Asuna-hub
+2026-08-19 22:16:52.549 [info] Using the Electron fetcher.
+2026-08-19 22:16:52.795 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-08-19 22:16:53.072 [info] [CopilotCLI] OpenTelemetry enabled: exporter=file, source=github.copilot
+2026-08-19 22:16:53.203 [info] [CopilotCLIChatSessionContentProvider] listSessions took 133.32623199999944ms
+2026-08-19 22:16:53.207 [info] [CopilotCLI] MCP server started. Lock file: /home/asuna/.copilot/ide/b4063877-69df-4747-af58-0c8b3f872820.lock
+2026-08-19 22:16:53.207 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-KKbWsW/mcp.sock#%2Fmcp
+2026-08-19 22:16:53.256 [info] Got Copilot token for Asuna-hub
+2026-08-19 22:16:53.256 [info] Copilot Chat: 0.60.0, VS Code: 1.132.0
+2026-08-19 22:16:53.359 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.359 [info] ConversationFeature: Activating contributions
+2026-08-19 22:16:53.359 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-08-19 22:16:53.376 [info] Registering default platform agent...
+2026-08-19 22:16:53.384 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.384 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:16:53.384 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.384 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:16:53.386 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.386 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:16:53.386 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.386 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:16:53.386 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.386 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:16:53.386 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.386 [info] [code-referencing] Public code references are enabled.
+2026-08-19 22:16:53.388 [info] activationBlocker from 'conversationFeature' took for 647ms
+2026-08-19 22:16:53.393 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent identity change. Has token: true
+2026-08-19 22:16:53.393 [info] copilot token sku: free_educational_quota
+2026-08-19 22:16:53.394 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-08-19 22:16:53.394 [info] BYOK: fetching known models list
+2026-08-19 22:16:53.395 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-08-19 22:16:53.408 [info] activationBlocker from 'languageModelAccess' took for 658ms
+2026-08-19 22:16:53.474 [info] [CopilotCLIChatSessionContentProvider] listSessions took 26.478079000000434ms
+2026-08-19 22:16:53.478 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-08-19 22:16:53.480 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-08-19 22:16:53.483 [error] Failed to create database. Falling back to in-memory db: Error: unable to open database file
+2026-08-19 22:16:53.489 [info] [CopilotCLIChatSessionContentProvider] listSessions took 4.084883000003174ms
+2026-08-19 22:16:53.568 [info] Fetched model metadata in 805ms b4db0311-ae94-4e93-b2bb-ba8ed3d034fb
+2026-08-19 22:16:53.724 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-08-19 22:16:53.772 [info] Latest entry: ccreq:latest.copilotmd
+2026-08-19 22:16:53.773 [info] ccreq:9efb867e.copilotmd | markdown
+2026-08-19 22:16:53.973 [info] ConversationFeature: BYOK models available
+2026-08-19 22:16:53.974 [info] copilot token sku: free_educational_quota
+2026-08-19 22:22:18.266 [info] ccreq:2fae9cbb.copilotmd | markdown
+2026-08-19 22:22:18.717 [info] ccreq:5defe526.copilotmd | markdown
+2026-08-19 22:22:18.728 [info] ccreq:5d7fdb49.copilotmd | markdown
+2026-08-19 22:22:18.738 [info] ccreq:d0c17279.copilotmd | markdown
+2026-08-19 22:22:19.819 [info] ccreq:0b5eae57.copilotmd | markdown
+2026-08-19 22:22:19.845 [info] ccreq:b43a7d72.copilotmd | markdown
+2026-08-19 22:22:20.007 [info] ccreq:833a3ddc.copilotmd | markdown
+2026-08-19 22:22:20.031 [info] ccreq:3ef86435.copilotmd | markdown
+2026-08-19 22:22:56.738 [info] ccreq:2b33c7af.copilotmd | markdown
+2026-08-19 22:22:56.768 [info] ccreq:653656dd.copilotmd | markdown
+2026-08-19 22:22:56.904 [info] ccreq:49c05948.copilotmd | markdown
+2026-08-19 22:22:56.936 [info] ccreq:15d6f96f.copilotmd | markdown
+2026-08-19 22:22:57.294 [info] ccreq:3bd31063.copilotmd | markdown
+2026-08-19 22:22:57.320 [info] ccreq:dbb359ec.copilotmd | markdown
+2026-08-19 22:22:57.429 [info] ccreq:1e45c805.copilotmd | markdown
+2026-08-19 22:22:57.455 [info] ccreq:2074b718.copilotmd | markdown
+2026-08-19 22:22:57.597 [info] ccreq:d5589d90.copilotmd | markdown
+2026-08-19 22:22:57.622 [info] ccreq:4d3781d9.copilotmd | markdown
+2026-08-19 22:22:58.223 [info] ccreq:7fecba11.copilotmd | markdown
+2026-08-19 22:22:58.237 [info] ccreq:65e31625.copilotmd | markdown
+2026-08-19 22:22:58.361 [info] ccreq:c1260192.copilotmd | markdown
+2026-08-19 22:22:58.374 [info] ccreq:98ba9fa9.copilotmd | markdown
+2026-08-19 22:22:58.829 [info] ccreq:5b15d369.copilotmd | markdown
+2026-08-19 22:22:58.850 [info] ccreq:c2e90ffc.copilotmd | markdown
+2026-08-19 22:22:59.730 [info] ccreq:400d58e6.copilotmd | markdown
+2026-08-19 22:22:59.755 [info] ccreq:6ae2bc11.copilotmd | markdown
+2026-08-19 22:22:59.946 [info] ccreq:18f43474.copilotmd | markdown
+2026-08-19 22:22:59.952 [warning] [relatedFiles] unknown language qml
+2026-08-19 22:22:59.973 [info] ccreq:91828fd4.copilotmd | markdown
+2026-08-19 22:23:00.131 [info] ccreq:c3618716.copilotmd | markdown
+2026-08-19 22:23:00.160 [info] ccreq:70f373f0.copilotmd | markdown
+2026-08-19 22:23:00.381 [info] ccreq:2266663c.copilotmd | markdown
+2026-08-19 22:23:00.403 [info] ccreq:16aecbcb.copilotmd | markdown
+2026-08-19 22:23:00.578 [info] [fetchCompletions] Request 2a38dbab-ca50-4fd8-9599-5dcbee40e210 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 595.9110910000163ms
+2026-08-19 22:23:00.585 [info] [fetchCompletions] Request 1dc390b7-c3f0-4859-bfee-c0a134ee9799 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 245.239963ms
+2026-08-19 22:23:00.661 [info] ccreq:75ac6794.copilotmd | markdown
+2026-08-19 22:23:00.675 [info] ccreq:3dfbaa26.copilotmd | markdown
+2026-08-19 22:23:00.807 [info] [fetchCompletions] Request ab48f28b-8ab7-4822-b73f-9a8934b47977 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 214.59528000000864ms
+2026-08-19 22:23:00.811 [info] ccreq:fca70dc3.copilotmd | markdown
+2026-08-19 22:23:01.084 [info] [fetchCompletions] Request 537c6f1f-1518-4172-883a-195f5fb19edf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 270.5683650000137ms
+2026-08-19 22:23:01.153 [info] ccreq:f8d2c321.copilotmd | markdown
+2026-08-19 22:23:01.315 [info] ccreq:381c262a.copilotmd | markdown
+2026-08-19 22:23:01.339 [info] ccreq:e7193039.copilotmd | markdown
+2026-08-19 22:23:01.416 [info] ccreq:81360199.copilotmd | markdown
+2026-08-19 22:23:01.438 [info] ccreq:1602784c.copilotmd | markdown
+2026-08-19 22:23:01.565 [info] ccreq:34dcd64e.copilotmd | markdown
+2026-08-19 22:23:01.589 [info] ccreq:fc493913.copilotmd | markdown
+2026-08-19 22:23:01.616 [info] [fetchCompletions] Request da0664ed-6b71-44da-b2c5-300700c30931 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 291.0667100000428ms
+2026-08-19 22:23:01.679 [info] ccreq:3a796d26.copilotmd | markdown
+2026-08-19 22:23:01.703 [info] ccreq:9f439651.copilotmd | markdown
+2026-08-19 22:23:01.731 [info] ccreq:87a1bce3.copilotmd | markdown
+2026-08-19 22:23:01.887 [info] ccreq:6909e2c6.copilotmd | markdown
+2026-08-19 22:23:01.915 [info] ccreq:2aa0a38a.copilotmd | markdown
+2026-08-19 22:23:02.629 [info] [fetchCompletions] Request d7a64447-37b1-4d13-a00b-ba87aa42814b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 511.0839369999594ms
+2026-08-19 22:23:02.668 [info] ccreq:3c112e7f.copilotmd | markdown
+2026-08-19 22:23:03.002 [info] ccreq:dbe0e7d2.copilotmd | markdown
+2026-08-19 22:23:03.045 [info] ccreq:de13e43c.copilotmd | markdown
+2026-08-19 22:23:03.288 [info] [fetchCompletions] Request 2c73036c-5cea-4f6b-98ac-f8db331b85e6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.0045159999863ms
+2026-08-19 22:23:03.327 [info] ccreq:40121eb0.copilotmd | markdown
+2026-08-19 22:23:03.989 [info] ccreq:e55e76fc.copilotmd | markdown
+2026-08-19 22:23:04.021 [info] ccreq:2a84eb82.copilotmd | markdown
+2026-08-19 22:23:04.190 [info] ccreq:c5dc61ab.copilotmd | markdown
+2026-08-19 22:23:04.212 [info] ccreq:d350f15c.copilotmd | markdown
+2026-08-19 22:23:04.217 [info] [fetchCompletions] Request 9991f996-f746-4620-b9b5-b02e651db1e2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 219.47740499995416ms
+2026-08-19 22:23:04.333 [info] ccreq:7d44c0c3.copilotmd | markdown
+2026-08-19 22:23:04.426 [info] ccreq:de24a79f.copilotmd | markdown
+2026-08-19 22:23:04.439 [info] ccreq:512f6bf0.copilotmd | markdown
+2026-08-19 22:23:04.617 [info] ccreq:131e41a0.copilotmd | markdown
+2026-08-19 22:23:04.633 [info] ccreq:6e7ac878.copilotmd | markdown
+2026-08-19 22:23:04.663 [info] [fetchCompletions] Request 86e7913e-8ec5-41dc-b11e-c619a3694360 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 249.89768599998206ms
+2026-08-19 22:23:04.746 [info] ccreq:4d81c63f.copilotmd | markdown
+2026-08-19 22:23:04.925 [info] ccreq:2edb4bf0.copilotmd | markdown
+2026-08-19 22:23:04.939 [info] ccreq:72eed1ba.copilotmd | markdown
+2026-08-19 22:23:05.137 [info] ccreq:5dfd4b7a.copilotmd | markdown
+2026-08-19 22:23:05.162 [info] ccreq:1cbda8e0.copilotmd | markdown
+2026-08-19 22:23:05.302 [info] ccreq:ceb44314.copilotmd | markdown
+2026-08-19 22:23:05.330 [info] ccreq:ac10d426.copilotmd | markdown
+2026-08-19 22:23:06.649 [info] ccreq:cfdd5910.copilotmd | markdown
+2026-08-19 22:23:06.675 [info] ccreq:54b04e4f.copilotmd | markdown
+2026-08-19 22:23:07.692 [info] ccreq:f34bbd7c.copilotmd | markdown
+2026-08-19 22:23:07.721 [info] ccreq:193bfaff.copilotmd | markdown
+2026-08-19 22:23:07.946 [info] [fetchCompletions] Request 7ddfd433-ad01-4b8e-97bb-f5303e799724 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 243.68434800003888ms
+2026-08-19 22:23:07.989 [info] ccreq:093a76c6.copilotmd | markdown
+2026-08-19 22:23:08.207 [info] ccreq:bdded555.copilotmd | markdown
+2026-08-19 22:23:08.236 [info] ccreq:44ce3ec6.copilotmd | markdown
+2026-08-19 22:23:08.340 [info] ccreq:a59eb227.copilotmd | markdown
+2026-08-19 22:23:08.380 [info] ccreq:a12f2563.copilotmd | markdown
+2026-08-19 22:23:08.891 [info] ccreq:2ad9e06d.copilotmd | markdown
+2026-08-19 22:23:08.918 [info] ccreq:ff5fec3a.copilotmd | markdown
+2026-08-19 22:23:09.592 [info] ccreq:18a0bdad.copilotmd | markdown
+2026-08-19 22:23:09.605 [info] ccreq:f524e97b.copilotmd | markdown
+2026-08-19 22:23:10.345 [info] ccreq:2f2aad94.copilotmd | markdown
+2026-08-19 22:23:10.375 [info] ccreq:78215110.copilotmd | markdown
+2026-08-19 22:23:10.458 [info] ccreq:906265a6.copilotmd | markdown
+2026-08-19 22:23:10.482 [info] ccreq:ea9fe681.copilotmd | markdown
+2026-08-19 22:23:10.563 [info] [fetchCompletions] Request 57dafe17-01e1-4423-ade5-ca52cb59151b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 209.95002799999202ms
+2026-08-19 22:23:10.570 [info] ccreq:2615b842.copilotmd | markdown
+2026-08-19 22:23:10.826 [info] [fetchCompletions] Request 41d8efc1-d52e-491d-b690-1bf54b4a517a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 249.41266799997538ms
+2026-08-19 22:23:10.868 [info] ccreq:1ddebc5f.copilotmd | markdown
+2026-08-19 22:23:10.925 [info] ccreq:04d8b7b3.copilotmd | markdown
+2026-08-19 22:23:10.942 [info] ccreq:4fe4987c.copilotmd | markdown
+2026-08-19 22:23:11.093 [info] ccreq:e6c31202.copilotmd | markdown
+2026-08-19 22:23:11.121 [info] ccreq:9ac6b3e7.copilotmd | markdown
+2026-08-19 22:23:11.164 [info] [fetchCompletions] Request db2ecfc8-fa06-4130-bbf3-a6310277a060 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 232.41113099997165ms
+2026-08-19 22:23:11.202 [info] ccreq:dbd1c88b.copilotmd | markdown
+2026-08-19 22:23:11.797 [info] ccreq:5684208e.copilotmd | markdown
+2026-08-19 22:23:11.808 [info] ccreq:d405b23f.copilotmd | markdown
+2026-08-19 22:23:11.901 [info] ccreq:9bbd3e45.copilotmd | markdown
+2026-08-19 22:23:11.914 [info] ccreq:f96f8735.copilotmd | markdown
+2026-08-19 22:23:12.024 [info] ccreq:73b52109.copilotmd | markdown
+2026-08-19 22:23:12.042 [info] ccreq:3416090c.copilotmd | markdown
+2026-08-19 22:23:15.665 [info] ccreq:2e614319.copilotmd | markdown
+2026-08-19 22:23:15.701 [info] ccreq:19c9251d.copilotmd | markdown
+2026-08-19 22:23:15.955 [info] [fetchCompletions] Request fbd43cf9-ed21-46bc-878c-f4f7767795dc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 279.2831329999608ms
+2026-08-19 22:23:15.986 [info] ccreq:f5012595.copilotmd | markdown
+2026-08-19 22:23:16.415 [info] ccreq:34a89e9d.copilotmd | markdown
+2026-08-19 22:23:16.443 [info] ccreq:41880be8.copilotmd | markdown
+2026-08-19 22:23:16.667 [info] [fetchCompletions] Request 3ae16520-b543-42a2-b7ce-519cde081fbc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 244.51712400000542ms
+2026-08-19 22:23:16.708 [info] ccreq:2cf6f5ef.copilotmd | markdown
+2026-08-19 22:25:03.083 [info] ccreq:0ffd88d1.copilotmd | markdown
+2026-08-19 22:25:03.120 [info] ccreq:bc92db6b.copilotmd | markdown
+2026-08-19 22:25:03.212 [info] ccreq:f1e65bfa.copilotmd | markdown
+2026-08-19 22:25:03.226 [info] ccreq:a12e5fed.copilotmd | markdown
+2026-08-19 22:25:03.378 [info] ccreq:98505f23.copilotmd | markdown
+2026-08-19 22:25:03.400 [info] ccreq:2f73f8f2.copilotmd | markdown
+2026-08-19 22:25:03.423 [info] [fetchCompletions] Request dbec24f8-5e09-4cf1-b17b-e8475cd266e1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 323.3304469999857ms
+2026-08-19 22:25:03.576 [info] ccreq:7f167c3a.copilotmd | markdown
+2026-08-19 22:25:03.590 [info] ccreq:4feb4a19.copilotmd | markdown
+2026-08-19 22:25:03.742 [info] ccreq:7eddbd0b.copilotmd | markdown
+2026-08-19 22:25:03.883 [info] ccreq:67e06692.copilotmd | markdown
+2026-08-19 22:25:03.902 [info] ccreq:b4ae1194.copilotmd | markdown
+2026-08-19 22:25:04.150 [info] [fetchCompletions] Request 7c46ad0b-2cdc-4a21-9ed1-8f92c17bccfe at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.4196239999728ms
+2026-08-19 22:25:04.180 [info] ccreq:aa5f0012.copilotmd | markdown
+2026-08-19 22:25:04.863 [info] ccreq:7b9ca306.copilotmd | markdown
+2026-08-19 22:25:04.898 [info] ccreq:cb57a3b2.copilotmd | markdown
+2026-08-19 22:25:05.101 [info] ccreq:10020f23.copilotmd | markdown
+2026-08-19 22:25:05.130 [info] ccreq:b7fba85f.copilotmd | markdown
+2026-08-19 22:25:05.135 [info] [fetchCompletions] Request 155fa3a3-75e8-47e8-8c67-0c0dba2597fa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 262.12088199995924ms
+2026-08-19 22:25:05.330 [info] ccreq:fbab66a9.copilotmd | markdown
+2026-08-19 22:25:05.354 [info] ccreq:9cf96fc4.copilotmd | markdown
+2026-08-19 22:25:05.388 [info] ccreq:2f212a44.copilotmd | markdown
+2026-08-19 22:25:05.569 [info] [fetchCompletions] Request 871eed05-5867-426f-9745-850e699d6245 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 261.17308099998627ms
+2026-08-19 22:25:05.647 [info] ccreq:77b3e0c5.copilotmd | markdown
+2026-08-19 22:25:05.680 [info] ccreq:f9309cfe.copilotmd | markdown
+2026-08-19 22:25:05.879 [info] ccreq:242c7f74.copilotmd | markdown
+2026-08-19 22:25:07.558 [info] ccreq:7b63bd1e.copilotmd | markdown
+2026-08-19 22:25:07.595 [info] ccreq:a6f1a43d.copilotmd | markdown
+2026-08-19 22:25:07.812 [info] [fetchCompletions] Request ddbff020-dfb5-422b-b955-f2bb8b1b1840 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 244.30243999999948ms
+2026-08-19 22:25:07.944 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:25:07.944 [info] request done: requestId: [2ed981ea-bd08-4d92-ad59-80e24bd41d5a] model deployment ID: []
+2026-08-19 22:25:08.134 [info] ccreq:7140a1fa.copilotmd | markdown
+2026-08-19 22:25:08.214 [info] ccreq:4c33d88c.copilotmd | markdown
+2026-08-19 22:25:08.220 [info] ccreq:06042124.copilotmd | markdown
+2026-08-19 22:25:08.246 [info] ccreq:a944ad45.copilotmd | markdown
+2026-08-19 22:25:08.300 [info] ccreq:7d29f2e4.copilotmd | success | nes-callisto-003 | 601ms | [XtabProvider]
+2026-08-19 22:25:08.457 [info] [fetchCompletions] Request c287eeb4-6a2e-453d-937c-777c3ac52f43 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 227.71986800001469ms
+2026-08-19 22:25:08.667 [info] ccreq:fcbd0dc2.copilotmd | markdown
+2026-08-19 22:25:10.086 [info] ccreq:4a006da5.copilotmd | markdown
+2026-08-19 22:25:10.115 [info] ccreq:6833db51.copilotmd | markdown
+2026-08-19 22:25:10.251 [info] ccreq:cc858c17.copilotmd | markdown
+2026-08-19 22:25:10.273 [info] ccreq:48fdeb1a.copilotmd | markdown
+2026-08-19 22:25:10.346 [info] [fetchCompletions] Request eb70f21e-f73f-4ad4-899a-b9003bc23b48 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 250.70094300003257ms
+2026-08-19 22:25:10.378 [info] ccreq:bff0006f.copilotmd | markdown
+2026-08-19 22:25:10.688 [info] [fetchCompletions] Request f54a7e1d-1a91-4ae6-82d7-f670efe9d050 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 303.30566299997736ms
+2026-08-19 22:25:10.846 [info] ccreq:5a538c45.copilotmd | markdown
+2026-08-19 22:25:11.055 [info] ccreq:4dc4601c.copilotmd | markdown
+2026-08-19 22:25:11.062 [info] ccreq:3cc77d7c.copilotmd | markdown
+2026-08-19 22:25:11.090 [info] ccreq:e0cf5172.copilotmd | markdown
+2026-08-19 22:25:11.134 [info] ccreq:a77af46d.copilotmd | markdown
+2026-08-19 22:25:11.157 [info] ccreq:2e100cbd.copilotmd | markdown
+2026-08-19 22:25:11.308 [info] [fetchCompletions] Request 6d2ddeaa-b4f0-4301-9703-4a06d718597a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 236.45403400005307ms
+2026-08-19 22:25:11.606 [info] [fetchCompletions] Request 80f717d6-d505-4622-9ad2-d7e69afdf7aa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 267.7123750000028ms
+2026-08-19 22:25:11.864 [info] ccreq:83e312dc.copilotmd | markdown
+2026-08-19 22:25:11.869 [info] ccreq:2898c0d9.copilotmd | markdown
+2026-08-19 22:25:12.150 [info] [fetchCompletions] Request 231d8257-5d01-4bf1-9575-143d09a11d20 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 257.814469999983ms
+2026-08-19 22:25:12.186 [info] ccreq:cdcb9293.copilotmd | markdown
+2026-08-19 22:25:12.429 [info] ccreq:ebde19fc.copilotmd | markdown
+2026-08-19 22:25:12.455 [info] ccreq:761bd857.copilotmd | markdown
+2026-08-19 22:25:17.183 [info] ccreq:d8dd2c3b.copilotmd | markdown
+2026-08-19 22:25:17.212 [info] ccreq:e88d623e.copilotmd | markdown
+2026-08-19 22:25:17.441 [info] [fetchCompletions] Request 7c17cad5-4a00-4e7d-9a90-4ba4010822b6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 248.49149399995804ms
+2026-08-19 22:25:17.628 [info] ccreq:2d4b6311.copilotmd | markdown
+2026-08-19 22:25:17.875 [info] [fetchCompletions] Request 65001bbe-fb74-447d-94ba-3a8d75b987d0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 230.53573799994774ms
+2026-08-19 22:25:17.901 [info] ccreq:e8cfdc44.copilotmd | markdown
+2026-08-19 22:25:17.960 [info] ccreq:d5c4ed12.copilotmd | markdown
+2026-08-19 22:25:17.989 [info] ccreq:9c93d6f5.copilotmd | markdown
+2026-08-19 22:25:18.144 [info] ccreq:fb8835ab.copilotmd | markdown
+2026-08-19 22:25:18.167 [info] ccreq:d09af7eb.copilotmd | markdown
+2026-08-19 22:25:18.274 [info] ccreq:46b19dea.copilotmd | markdown
+2026-08-19 22:25:18.298 [info] ccreq:10da27b6.copilotmd | markdown
+2026-08-19 22:25:18.372 [info] ccreq:490e8efd.copilotmd | markdown
+2026-08-19 22:25:18.384 [info] ccreq:3c123607.copilotmd | markdown
+2026-08-19 22:25:18.724 [info] ccreq:4a37d6c1.copilotmd | markdown
+2026-08-19 22:25:18.755 [info] ccreq:dd403b78.copilotmd | markdown
+2026-08-19 22:25:19.648 [info] ccreq:3c9ca235.copilotmd | markdown
+2026-08-19 22:25:19.679 [info] ccreq:e4c12800.copilotmd | markdown
+2026-08-19 22:25:19.999 [info] ccreq:48b12d1a.copilotmd | markdown
+2026-08-19 22:25:20.038 [info] ccreq:ccd2b99f.copilotmd | markdown
+2026-08-19 22:25:20.251 [info] [fetchCompletions] Request b72fe092-2981-4457-ad1a-38d850aca3fb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 241.9220000000205ms
+2026-08-19 22:25:20.287 [info] ccreq:883745bd.copilotmd | markdown
+2026-08-19 22:25:26.475 [info] ccreq:9a55f1cd.copilotmd | markdown
+2026-08-19 22:25:26.499 [info] ccreq:631cc661.copilotmd | markdown
+2026-08-19 22:25:26.736 [info] [fetchCompletions] Request ea404479-020c-4133-8ed1-cd6b495e4819 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 234.48927999997977ms
+2026-08-19 22:25:26.809 [info] ccreq:825b8f1f.copilotmd | markdown
+2026-08-19 22:25:26.839 [info] ccreq:764cb2df.copilotmd | markdown
+2026-08-19 22:25:26.845 [info] ccreq:cc528189.copilotmd | markdown
+2026-08-19 22:25:26.854 [info] ccreq:73c79d34.copilotmd | markdown
+2026-08-19 22:25:27.053 [info] [fetchCompletions] Request 2f4a5bab-f0ae-49f4-91a4-25586f69ae7b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 197.54464700003155ms
+2026-08-19 22:25:27.118 [info] ccreq:c4ccb19d.copilotmd | markdown
+2026-08-19 22:25:27.395 [info] [fetchCompletions] Request b49e9217-c940-46b6-af0d-cb01df825e46 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 249.29114999994636ms
+2026-08-19 22:25:27.425 [info] ccreq:1ea4286c.copilotmd | markdown
+2026-08-19 22:25:27.487 [info] ccreq:ec0f1027.copilotmd | markdown
+2026-08-19 22:25:27.513 [info] ccreq:2f6ab514.copilotmd | markdown
+2026-08-19 22:25:28.710 [info] ccreq:cacc05d4.copilotmd | markdown
+2026-08-19 22:25:28.743 [info] ccreq:5cb7f000.copilotmd | markdown
+2026-08-19 22:25:29.087 [info] ccreq:17e29d85.copilotmd | markdown
+2026-08-19 22:25:29.111 [info] ccreq:e1fc0d9e.copilotmd | markdown
+2026-08-19 22:25:29.204 [info] ccreq:04758d8f.copilotmd | markdown
+2026-08-19 22:25:29.217 [info] ccreq:d642ec72.copilotmd | markdown
+2026-08-19 22:25:33.927 [info] ccreq:58b680d7.copilotmd | markdown
+2026-08-19 22:25:33.954 [info] ccreq:804afa67.copilotmd | markdown
+2026-08-19 22:25:34.179 [info] [fetchCompletions] Request 4d8fe10c-edf4-48a2-9c02-c70dfddedbeb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 245.39837700000498ms
+2026-08-19 22:25:34.248 [info] ccreq:ade0ccc3.copilotmd | markdown
+2026-08-19 22:25:34.536 [info] [fetchCompletions] Request 5e7cc786-4497-4f4a-a898-ab5e741061aa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 271.09968300000764ms
+2026-08-19 22:25:34.583 [info] ccreq:d1aa8459.copilotmd | markdown
+2026-08-19 22:25:34.728 [info] ccreq:e5461f0c.copilotmd | markdown
+2026-08-19 22:25:34.758 [info] ccreq:beb2c2a6.copilotmd | markdown
+2026-08-19 22:25:34.976 [info] [fetchCompletions] Request 531ac498-a689-42e1-a73a-824325d7c1d7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 239.9146259999834ms
+2026-08-19 22:25:35.043 [info] ccreq:10b3b834.copilotmd | markdown
+2026-08-19 22:25:35.335 [info] [fetchCompletions] Request 06d02bae-18b3-4222-9257-09cbb28ce75a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 268.86180900002364ms
+2026-08-19 22:25:35.393 [info] ccreq:6c0950f1.copilotmd | markdown
+2026-08-19 22:25:38.481 [info] ccreq:ba30696a.copilotmd | markdown
+2026-08-19 22:25:38.504 [info] ccreq:32f928c5.copilotmd | markdown
+2026-08-19 22:25:38.711 [info] [fetchCompletions] Request f11f3a02-d79c-476b-962d-69ca0258049d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 203.75084899994545ms
+2026-08-19 22:25:38.764 [info] ccreq:1fd3dcac.copilotmd | markdown
+2026-08-19 22:25:39.026 [info] [fetchCompletions] Request 1fbbfbb5-a996-4ea5-b98e-6240b004306a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 253.7394220000133ms
+2026-08-19 22:25:39.059 [info] ccreq:f7484924.copilotmd | markdown
+2026-08-19 22:25:39.284 [info] ccreq:8cca8837.copilotmd | markdown
+2026-08-19 22:25:39.308 [info] ccreq:1198b9d9.copilotmd | markdown
+2026-08-19 22:25:39.466 [info] ccreq:f962a7e7.copilotmd | markdown
+2026-08-19 22:25:39.488 [info] ccreq:8a180533.copilotmd | markdown
+2026-08-19 22:25:39.883 [info] ccreq:5324be42.copilotmd | markdown
+2026-08-19 22:25:39.890 [info] ccreq:a7b6eae1.copilotmd | markdown
+2026-08-19 22:25:39.910 [info] ccreq:42ea6dc0.copilotmd | markdown
+2026-08-19 22:25:40.136 [info] [fetchCompletions] Request a5755d2b-0b8c-4825-b739-317f79dbac41 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 239.33439299999736ms
+2026-08-19 22:25:40.213 [info] ccreq:5f7b2d96.copilotmd | markdown
+2026-08-19 22:25:40.528 [info] [fetchCompletions] Request 20959838-a6e9-46fa-a6ab-3dbcda537281 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 292.491830999963ms
+2026-08-19 22:25:40.564 [info] ccreq:55a5d48c.copilotmd | markdown
+2026-08-19 22:25:40.736 [info] ccreq:57f78d12.copilotmd | markdown
+2026-08-19 22:25:40.761 [info] ccreq:d5da7209.copilotmd | markdown
+2026-08-19 22:25:40.980 [info] [fetchCompletions] Request b762f006-c4f6-4ce3-a80e-f5e8530ffab7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 237.032050000038ms
+2026-08-19 22:25:41.085 [info] ccreq:671583e6.copilotmd | markdown
+2026-08-19 22:25:41.098 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:25:41.099 [info] request done: requestId: [5369b761-edc3-4ede-8a95-f42e06d7c14f] model deployment ID: []
+2026-08-19 22:25:41.108 [info] ccreq:810baf54.copilotmd | markdown
+2026-08-19 22:25:41.126 [info] ccreq:7b1d3fac.copilotmd | markdown
+2026-08-19 22:25:41.398 [info] [fetchCompletions] Request 0b7f0001-1656-4fa8-8023-8e3bd8a31884 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 268.77496199996676ms
+2026-08-19 22:25:41.416 [info] ccreq:ed66179d.copilotmd | success | nes-callisto-003 | 563ms | [XtabProvider]
+2026-08-19 22:25:41.457 [info] ccreq:141ac0c6.copilotmd | markdown
+2026-08-19 22:25:43.722 [info] ccreq:6ca69c47.copilotmd | markdown
+2026-08-19 22:25:43.749 [info] ccreq:299690d2.copilotmd | markdown
+2026-08-19 22:25:43.970 [info] ccreq:697165e8.copilotmd | markdown
+2026-08-19 22:25:43.992 [info] ccreq:88913fe0.copilotmd | markdown
+2026-08-19 22:25:44.026 [info] [fetchCompletions] Request e34d4884-a1a6-4bcd-aeaf-3d01ebe26eba at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 274.1995659999084ms
+2026-08-19 22:25:44.107 [info] ccreq:17fdf77d.copilotmd | markdown
+2026-08-19 22:25:44.154 [info] ccreq:41df16cb.copilotmd | markdown
+2026-08-19 22:25:44.175 [info] ccreq:131e457c.copilotmd | markdown
+2026-08-19 22:25:44.295 [info] ccreq:eaccc184.copilotmd | markdown
+2026-08-19 22:25:44.308 [info] ccreq:c13c020c.copilotmd | markdown
+2026-08-19 22:25:44.541 [info] [fetchCompletions] Request 707a5fc7-7f08-4dc5-8766-8c25e1130eba at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 229.0846020000754ms
+2026-08-19 22:25:44.599 [info] ccreq:ea0c78fb.copilotmd | markdown
+2026-08-19 22:25:44.741 [info] ccreq:81b60fa4.copilotmd | markdown
+2026-08-19 22:25:44.761 [info] ccreq:ed3bfe12.copilotmd | markdown
+2026-08-19 22:25:44.875 [info] [fetchCompletions] Request d33ee09f-fa89-43c3-ab1a-491b36ec7143 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 259.71212500007823ms
+2026-08-19 22:25:45.070 [info] ccreq:ce9fe26a.copilotmd | markdown
+2026-08-19 22:25:45.139 [info] ccreq:614326b6.copilotmd | markdown
+2026-08-19 22:25:45.176 [info] ccreq:e0dc835e.copilotmd | markdown
+2026-08-19 22:25:45.258 [info] [fetchCompletions] Request d6675a07-2b36-42f8-95bb-a6c14c409837 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 281.71246700000484ms
+2026-08-19 22:25:45.371 [info] ccreq:d0b87fca.copilotmd | markdown
+2026-08-19 22:25:45.398 [info] ccreq:7f05d0ae.copilotmd | markdown
+2026-08-19 22:25:45.402 [info] ccreq:46b1fb74.copilotmd | markdown
+2026-08-19 22:25:45.639 [info] ccreq:880cd04b.copilotmd | markdown
+2026-08-19 22:25:45.677 [info] ccreq:b7f07120.copilotmd | markdown
+2026-08-19 22:25:45.902 [info] [fetchCompletions] Request 59b50d3e-46fb-4181-a3bd-38cf86089a6a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 253.43475500005297ms
+2026-08-19 22:25:45.969 [info] ccreq:0c26be35.copilotmd | markdown
+2026-08-19 22:25:46.183 [info] ccreq:24775b2c.copilotmd | markdown
+2026-08-19 22:25:46.201 [info] ccreq:b6047e27.copilotmd | markdown
+2026-08-19 22:25:46.227 [info] [fetchCompletions] Request f74ffd0a-3cb8-4452-99cb-0f3d5ecc43db at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 234.10214600001927ms
+2026-08-19 22:25:46.416 [info] ccreq:4b9d0a33.copilotmd | markdown
+2026-08-19 22:25:46.507 [info] ccreq:0d560a73.copilotmd | markdown
+2026-08-19 22:25:46.515 [info] ccreq:2806f79d.copilotmd | markdown
+2026-08-19 22:25:46.799 [info] [fetchCompletions] Request d3082b30-8790-439b-b33f-5ba2df41d405 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 282.7229459999362ms
+2026-08-19 22:25:46.814 [info] ccreq:76070cd9.copilotmd | markdown
+2026-08-19 22:25:47.074 [info] [fetchCompletions] Request 922a095f-85fc-4939-b5d0-0501e7bec9ca at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 251.72386000002734ms
+2026-08-19 22:25:47.082 [info] ccreq:525345cd.copilotmd | markdown
+2026-08-19 22:25:47.103 [info] ccreq:ccffe87b.copilotmd | markdown
+2026-08-19 22:25:47.168 [info] ccreq:57e434c6.copilotmd | markdown
+2026-08-19 22:25:47.194 [info] ccreq:88817e9e.copilotmd | markdown
+2026-08-19 22:25:47.217 [info] ccreq:14f55517.copilotmd | markdown
+2026-08-19 22:25:47.426 [info] [fetchCompletions] Request 032df88a-17db-4186-936b-8032ab1b8f6b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 320.79716800001916ms
+2026-08-19 22:25:47.468 [info] ccreq:3bb4c231.copilotmd | markdown
+2026-08-19 22:25:47.508 [info] ccreq:6a7afb60.copilotmd | markdown
+2026-08-19 22:25:47.520 [info] ccreq:9ab886f7.copilotmd | markdown
+2026-08-19 22:25:47.612 [info] [fetchCompletions] Request 97c8e9de-a870-441d-af69-d9eb9883149a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 212.95362000004388ms
+2026-08-19 22:25:47.758 [info] ccreq:575a7290.copilotmd | markdown
+2026-08-19 22:25:47.883 [info] [fetchCompletions] Request 54388e6f-5882-4700-b5f5-4d21f8cdf371 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 208.92053600004874ms
+2026-08-19 22:25:47.888 [info] ccreq:c67d368b.copilotmd | markdown
+2026-08-19 22:25:50.110 [info] ccreq:05518591.copilotmd | markdown
+2026-08-19 22:25:50.137 [info] ccreq:4baa5e36.copilotmd | markdown
+2026-08-19 22:25:50.324 [info] [fetchCompletions] Request ebcf0d9b-cf09-4255-9ba4-f370434ae6a7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 205.63695099996403ms
+2026-08-19 22:25:50.374 [info] ccreq:d9453246.copilotmd | markdown
+2026-08-19 22:25:50.654 [info] [fetchCompletions] Request 3a46f6ff-4137-4842-b640-3b585a1c56d3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 264.8044079999672ms
+2026-08-19 22:25:50.685 [info] ccreq:a432b502.copilotmd | markdown
+2026-08-19 22:25:50.857 [info] ccreq:00c5dd5a.copilotmd | markdown
+2026-08-19 22:25:50.880 [info] ccreq:94278c1f.copilotmd | markdown
+2026-08-19 22:25:50.959 [info] ccreq:759ad335.copilotmd | markdown
+2026-08-19 22:25:50.982 [info] ccreq:31372019.copilotmd | markdown
+2026-08-19 22:25:51.330 [info] ccreq:04776daa.copilotmd | markdown
+2026-08-19 22:25:51.354 [info] ccreq:68c9093a.copilotmd | markdown
+2026-08-19 22:25:51.579 [info] ccreq:d681b81e.copilotmd | markdown
+2026-08-19 22:25:51.605 [info] ccreq:036e6406.copilotmd | markdown
+2026-08-19 22:25:52.967 [info] ccreq:eb73b2f9.copilotmd | markdown
+2026-08-19 22:25:52.991 [info] ccreq:68b91eea.copilotmd | markdown
+2026-08-19 22:25:53.180 [info] ccreq:02222ea6.copilotmd | markdown
+2026-08-19 22:25:53.200 [info] ccreq:e7a9b8d0.copilotmd | markdown
+2026-08-19 22:25:53.818 [info] ccreq:fe5400e5.copilotmd | markdown
+2026-08-19 22:25:53.842 [info] ccreq:50ece2f8.copilotmd | markdown
+2026-08-19 22:25:54.232 [info] ccreq:bafc5bcd.copilotmd | markdown
+2026-08-19 22:25:54.258 [info] ccreq:c8e722ed.copilotmd | markdown
+2026-08-19 22:25:54.595 [info] ccreq:1b833188.copilotmd | markdown
+2026-08-19 22:25:54.621 [info] ccreq:65900970.copilotmd | markdown
+2026-08-19 22:25:54.711 [info] ccreq:ca3626f2.copilotmd | markdown
+2026-08-19 22:25:54.738 [info] ccreq:fd5ade40.copilotmd | markdown
+2026-08-19 22:25:54.979 [info] [fetchCompletions] Request a2b41f75-74d0-4c8f-a3d1-65c7103ae2f3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 259.515167000005ms
+2026-08-19 22:25:55.021 [info] ccreq:f84de6aa.copilotmd | markdown
+2026-08-19 22:25:55.323 [info] ccreq:9c0620d1.copilotmd | markdown
+2026-08-19 22:25:55.350 [info] ccreq:8ea6448f.copilotmd | markdown
+2026-08-19 22:25:55.615 [info] [fetchCompletions] Request fed54e23-40f2-4a61-b4b9-363be2046264 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 283.19268400000874ms
+2026-08-19 22:25:55.653 [info] ccreq:bed06f2c.copilotmd | markdown
+2026-08-19 22:25:55.983 [info] [fetchCompletions] Request 11e5971e-6ac7-4633-80fb-473ddcbf7964 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 322.2769630000694ms
+2026-08-19 22:25:55.986 [info] ccreq:f7318743.copilotmd | markdown
+2026-08-19 22:25:57.974 [info] ccreq:394f617a.copilotmd | markdown
+2026-08-19 22:25:57.996 [info] ccreq:b342d8ac.copilotmd | markdown
+2026-08-19 22:25:58.229 [info] [fetchCompletions] Request 8d793a5c-97ef-4c9f-82ae-50f7577e491f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 226.6459250000771ms
+2026-08-19 22:25:58.263 [info] ccreq:be80673a.copilotmd | markdown
+2026-08-19 22:26:02.726 [info] ccreq:1467c592.copilotmd | markdown
+2026-08-19 22:26:03.329 [info] ccreq:a3263830.copilotmd | markdown
+2026-08-19 22:26:03.368 [info] ccreq:f4ff8b66.copilotmd | markdown
+2026-08-19 22:26:03.602 [info] [fetchCompletions] Request 4c78df5b-f281-4f37-bc9c-255db31016ad at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 261.37640300008934ms
+2026-08-19 22:26:03.676 [info] ccreq:81179b95.copilotmd | markdown
+2026-08-19 22:26:03.941 [info] [fetchCompletions] Request 0ed696a6-0553-4855-a1c2-adaf46cac2c7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 245.79327599995304ms
+2026-08-19 22:26:03.974 [info] ccreq:5e097ae3.copilotmd | markdown
+2026-08-19 22:26:04.209 [info] ccreq:67fa42e9.copilotmd | markdown
+2026-08-19 22:26:04.244 [info] ccreq:07ae6037.copilotmd | markdown
+2026-08-19 22:26:04.377 [info] ccreq:a3efd7d6.copilotmd | markdown
+2026-08-19 22:26:04.405 [info] ccreq:4912ffdc.copilotmd | markdown
+2026-08-19 22:26:04.468 [info] [fetchCompletions] Request 7641760f-0d3e-4507-8488-6b414b389f6c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 250.86039200006053ms
+2026-08-19 22:26:04.531 [info] ccreq:159c4d8c.copilotmd | markdown
+2026-08-19 22:26:04.643 [info] ccreq:80c4095b.copilotmd | markdown
+2026-08-19 22:26:04.679 [info] ccreq:e495ae72.copilotmd | markdown
+2026-08-19 22:26:04.747 [info] [fetchCompletions] Request 678a2d05-7e48-4b28-a31a-d0218bdf16e2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 208.80291700002272ms
+2026-08-19 22:26:04.815 [info] ccreq:f8fc8fdd.copilotmd | markdown
+2026-08-19 22:26:05.026 [info] ccreq:8dae9236.copilotmd | markdown
+2026-08-19 22:26:05.033 [info] ccreq:8105aa82.copilotmd | markdown
+2026-08-19 22:26:05.067 [info] ccreq:75b4a20d.copilotmd | markdown
+2026-08-19 22:26:05.258 [info] [fetchCompletions] Request e09c5bf8-5749-4d92-8a1b-dae8794b5d2e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 217.0517300000647ms
+2026-08-19 22:26:05.454 [info] ccreq:54680cd1.copilotmd | markdown
+2026-08-19 22:26:05.713 [info] ccreq:99957468.copilotmd | markdown
+2026-08-19 22:26:05.741 [info] ccreq:0b87dcdf.copilotmd | markdown
+2026-08-19 22:26:05.752 [info] [fetchCompletions] Request 529640bc-47bb-4278-ab93-99e4f46a8039 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 278.9295019999845ms
+2026-08-19 22:26:05.788 [info] ccreq:b8a95acf.copilotmd | markdown
+2026-08-19 22:26:06.263 [info] ccreq:cb275d2c.copilotmd | markdown
+2026-08-19 22:26:06.296 [info] ccreq:a8a87444.copilotmd | markdown
+2026-08-19 22:26:06.563 [info] ccreq:50b955fc.copilotmd | markdown
+2026-08-19 22:26:06.588 [info] ccreq:f0a445c5.copilotmd | markdown
+2026-08-19 22:26:07.318 [info] ccreq:4b60ef91.copilotmd | markdown
+2026-08-19 22:26:07.334 [info] ccreq:2f05fae1.copilotmd | markdown
+2026-08-19 22:26:07.528 [info] ccreq:e4982d8a.copilotmd | markdown
+2026-08-19 22:26:07.540 [info] ccreq:c12f3b48.copilotmd | markdown
+2026-08-19 22:26:07.761 [info] ccreq:8349d82b.copilotmd | markdown
+2026-08-19 22:26:07.783 [info] ccreq:27624f8e.copilotmd | markdown
+2026-08-19 22:26:08.018 [info] [fetchCompletions] Request cb040fbc-495f-4cfd-b37e-7e7aa27fbc27 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 233.34561399999075ms
+2026-08-19 22:26:08.028 [info] ccreq:fdd54ed5.copilotmd | markdown
+2026-08-19 22:26:08.050 [info] ccreq:80509e7d.copilotmd | markdown
+2026-08-19 22:26:08.087 [info] ccreq:b732240b.copilotmd | markdown
+2026-08-19 22:26:08.754 [info] [fetchCompletions] Request 7ab2065d-8dcb-402f-b40b-95888d333e63 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 499.47541899990756ms
+2026-08-19 22:26:08.792 [info] ccreq:ffa18548.copilotmd | markdown
+2026-08-19 22:26:12.505 [info] ccreq:b500af2d.copilotmd | markdown
+2026-08-19 22:26:12.528 [info] ccreq:f8a4b03d.copilotmd | markdown
+2026-08-19 22:26:12.882 [info] ccreq:c3709ac9.copilotmd | markdown
+2026-08-19 22:26:12.893 [info] ccreq:4d34af92.copilotmd | markdown
+2026-08-19 22:26:12.979 [info] [fetchCompletions] Request cf7a10a0-0206-4c1e-a4e9-ff5b5e4ea831 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 248.69372199999634ms
+2026-08-19 22:26:13.022 [info] ccreq:6abe170e.copilotmd | markdown
+2026-08-19 22:26:13.086 [info] ccreq:444aa07d.copilotmd | markdown
+2026-08-19 22:26:13.108 [info] ccreq:796f9994.copilotmd | markdown
+2026-08-19 22:26:13.268 [info] ccreq:0e81da89.copilotmd | markdown
+2026-08-19 22:26:13.292 [info] ccreq:c18b4a2c.copilotmd | markdown
+2026-08-19 22:26:13.436 [info] ccreq:5df15359.copilotmd | markdown
+2026-08-19 22:26:13.448 [info] ccreq:d912c9ef.copilotmd | markdown
+2026-08-19 22:26:13.605 [info] ccreq:1a8eef16.copilotmd | markdown
+2026-08-19 22:26:13.623 [info] ccreq:e39086c4.copilotmd | markdown
+2026-08-19 22:26:13.867 [info] ccreq:7ba48c74.copilotmd | markdown
+2026-08-19 22:26:13.877 [info] ccreq:c491292b.copilotmd | markdown
+2026-08-19 22:26:14.092 [info] [fetchCompletions] Request c5dc3570-a3ec-4e6c-8e2f-a860a0b8996e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 264.6770659999456ms
+2026-08-19 22:26:14.137 [info] ccreq:bc5b68ba.copilotmd | markdown
+2026-08-19 22:26:14.415 [info] [fetchCompletions] Request 57691f8a-591b-455c-8ca3-24f3777f1e09 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 274.64304600004107ms
+2026-08-19 22:26:14.452 [info] ccreq:dab890eb.copilotmd | markdown
+2026-08-19 22:26:14.538 [info] ccreq:13df9e1d.copilotmd | markdown
+2026-08-19 22:26:14.569 [info] ccreq:d979b4d7.copilotmd | markdown
+2026-08-19 22:26:14.788 [info] ccreq:64633a73.copilotmd | markdown
+2026-08-19 22:26:14.800 [info] ccreq:2d7d62f1.copilotmd | markdown
+2026-08-19 22:26:14.837 [info] ccreq:11722909.copilotmd | markdown
+2026-08-19 22:26:14.848 [info] ccreq:0c15d839.copilotmd | markdown
+2026-08-19 22:26:15.021 [info] [fetchCompletions] Request d9e0052b-df46-4ee5-b627-622fa449fcba at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 472.69646500004455ms
+2026-08-19 22:26:15.038 [info] ccreq:c451377f.copilotmd | markdown
+2026-08-19 22:26:15.069 [info] ccreq:dbf1f961.copilotmd | markdown
+2026-08-19 22:26:15.083 [info] ccreq:46d4b4a2.copilotmd | markdown
+2026-08-19 22:26:15.335 [info] [fetchCompletions] Request f389cd01-5540-4aea-9380-6e488c8912de at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 250.7267709999578ms
+2026-08-19 22:26:15.396 [info] ccreq:53c7a6a1.copilotmd | markdown
+2026-08-19 22:26:15.693 [info] [fetchCompletions] Request 027d2d5e-fec7-4b34-b1ba-cac062fc7b08 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 267.9785850000335ms
+2026-08-19 22:26:15.723 [info] ccreq:fa8029d8.copilotmd | markdown
+2026-08-19 22:26:16.486 [info] ccreq:eb81d047.copilotmd | markdown
+2026-08-19 22:26:16.498 [info] ccreq:b3d29248.copilotmd | markdown
+2026-08-19 22:26:16.727 [info] [fetchCompletions] Request 3ea3341c-399d-42c7-ab5e-74adf9fe0ebc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 225.3711389999371ms
+2026-08-19 22:26:16.765 [info] ccreq:c7bc378c.copilotmd | markdown
+2026-08-19 22:26:17.740 [info] ccreq:8c113c84.copilotmd | markdown
+2026-08-19 22:26:17.775 [info] ccreq:2176ffdc.copilotmd | markdown
+2026-08-19 22:26:17.892 [info] ccreq:79f9059f.copilotmd | markdown
+2026-08-19 22:26:17.926 [info] ccreq:c90eae3a.copilotmd | markdown
+2026-08-19 22:26:18.074 [info] ccreq:0da99bdb.copilotmd | markdown
+2026-08-19 22:26:18.105 [info] ccreq:82fa7e95.copilotmd | markdown
+2026-08-19 22:26:18.355 [info] ccreq:fb9b6527.copilotmd | markdown
+2026-08-19 22:26:18.379 [info] ccreq:c925c9b2.copilotmd | markdown
+2026-08-19 22:26:18.491 [info] ccreq:0391006c.copilotmd | markdown
+2026-08-19 22:26:18.515 [info] ccreq:ba5a5f90.copilotmd | markdown
+2026-08-19 22:26:18.723 [info] [fetchCompletions] Request 480b432f-7842-4084-9d57-cdcdcd9ef2d7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 201.98874499998055ms
+2026-08-19 22:26:18.799 [info] ccreq:dfabb607.copilotmd | markdown
+2026-08-19 22:26:18.909 [info] ccreq:cbd0b549.copilotmd | markdown
+2026-08-19 22:26:18.933 [info] ccreq:dd139b7d.copilotmd | markdown
+2026-08-19 22:26:19.056 [info] [fetchCompletions] Request 7a276c82-7fb9-4d34-a7f2-85a030d400d4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 240.48699699994177ms
+2026-08-19 22:26:19.096 [info] ccreq:de1b6dd9.copilotmd | markdown
+2026-08-19 22:26:21.476 [info] ccreq:7ca5e654.copilotmd | markdown
+2026-08-19 22:26:21.506 [info] ccreq:08245230.copilotmd | markdown
+2026-08-19 22:26:21.722 [info] [fetchCompletions] Request a49a71fb-8d86-4394-9968-48f02b7511aa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 237.99426700000186ms
+2026-08-19 22:26:21.764 [info] ccreq:aeb03333.copilotmd | markdown
+2026-08-19 22:26:21.976 [info] ccreq:0620726f.copilotmd | markdown
+2026-08-19 22:26:22.009 [info] ccreq:c6463c16.copilotmd | markdown
+2026-08-19 22:26:22.481 [info] ccreq:523e1c41.copilotmd | markdown
+2026-08-19 22:26:22.505 [info] ccreq:6e5a7496.copilotmd | markdown
+2026-08-19 22:26:22.789 [info] [fetchCompletions] Request ee63e85a-51e6-4764-935c-965b6c75c1f8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 801.8611120000714ms
+2026-08-19 22:26:22.794 [info] ccreq:1930226f.copilotmd | markdown
+2026-08-19 22:26:44.201 [info] ccreq:d630a050.copilotmd | markdown
+2026-08-19 22:26:44.223 [info] ccreq:2bcbbeb8.copilotmd | markdown
+2026-08-19 22:26:44.543 [info] [fetchCompletions] Request faf9a33b-d3d4-4ef5-afd3-2b1c04008313 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 317.6771130000707ms
+2026-08-19 22:26:44.604 [info] ccreq:59fa6969.copilotmd | markdown
+2026-08-19 22:26:45.014 [info] ccreq:7a36bbbd.copilotmd | markdown
+2026-08-19 22:26:45.387 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:26:45.390 [info] request done: requestId: [6c8ce1f9-02f0-49d3-bd3a-982736c547fc] model deployment ID: []
+2026-08-19 22:26:45.658 [info] ccreq:8c60d5ff.copilotmd | success | nes-callisto-003 | 548ms | [XtabProvider]
+2026-08-19 22:26:48.275 [info] ccreq:925916b5.copilotmd | markdown
+2026-08-19 22:26:51.968 [info] ccreq:4d30d3d1.copilotmd | markdown
+2026-08-19 22:26:54.401 [info] ccreq:80d53d93.copilotmd | markdown
+2026-08-19 22:26:54.430 [info] ccreq:d0894f30.copilotmd | markdown
+2026-08-19 22:26:54.495 [info] ccreq:d1ef9812.copilotmd | markdown
+2026-08-19 22:26:54.517 [info] ccreq:2a6044fc.copilotmd | markdown
+2026-08-19 22:26:54.858 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:26:54.858 [info] request done: requestId: [3d504308-0120-4911-b557-b9c8614d82bd] model deployment ID: []
+2026-08-19 22:26:54.863 [info] ccreq:eb568136.copilotmd | success | nes-callisto-003 | 255ms | [XtabProvider]
+2026-08-19 22:26:55.231 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:26:55.232 [info] request done: requestId: [0781b8e5-dbde-45bd-b3e8-fc50cc85f18a] model deployment ID: []
+2026-08-19 22:26:55.425 [info] ccreq:193495e7.copilotmd | success | copilot-suggestions-prod-euporie-03 | 552ms | [nes.nextCursorPosition]
+2026-08-19 22:48:58.622 [info] ccreq:33fc1cfd.copilotmd | markdown
+2026-08-19 22:48:58.650 [info] ccreq:d6c68a27.copilotmd | markdown
+2026-08-19 22:49:12.109 [info] ccreq:a5c50440.copilotmd | markdown
+2026-08-19 22:49:12.145 [info] ccreq:09bec59e.copilotmd | markdown
+2026-08-19 22:49:12.361 [info] ccreq:dbfd221a.copilotmd | markdown
+2026-08-19 22:49:12.388 [info] ccreq:ee7c66b7.copilotmd | markdown
+2026-08-19 22:49:13.478 [info] ccreq:18fc94dd.copilotmd | markdown
+2026-08-19 22:49:13.501 [info] ccreq:72fa6d4f.copilotmd | markdown
+2026-08-19 22:49:13.725 [info] ccreq:c877b3e8.copilotmd | markdown
+2026-08-19 22:49:13.747 [info] ccreq:efc01ac8.copilotmd | markdown
+2026-08-19 22:49:16.838 [info] ccreq:d0058d44.copilotmd | markdown
+2026-08-19 22:49:16.854 [info] ccreq:1d7b575b.copilotmd | markdown
+2026-08-19 22:49:17.016 [info] ccreq:eb096946.copilotmd | markdown
+2026-08-19 22:49:17.038 [info] ccreq:db243b16.copilotmd | markdown
+2026-08-19 22:49:17.177 [info] ccreq:839a3aae.copilotmd | markdown
+2026-08-19 22:49:17.200 [info] ccreq:358b4524.copilotmd | markdown
+2026-08-19 22:49:17.562 [info] ccreq:ca8e9523.copilotmd | markdown
+2026-08-19 22:49:17.587 [info] ccreq:25fa67fb.copilotmd | markdown
+2026-08-19 22:49:18.211 [info] ccreq:46885bf9.copilotmd | markdown
+2026-08-19 22:49:18.232 [info] ccreq:8a2dcc76.copilotmd | markdown
+2026-08-19 22:49:18.561 [info] ccreq:8aaa8694.copilotmd | markdown
+2026-08-19 22:49:18.583 [info] ccreq:c43883da.copilotmd | markdown
+2026-08-19 22:49:19.113 [info] ccreq:a832380d.copilotmd | markdown
+2026-08-19 22:49:19.128 [info] ccreq:fd364c7e.copilotmd | markdown
+2026-08-19 22:49:19.229 [info] ccreq:7a7384d5.copilotmd | markdown
+2026-08-19 22:49:19.250 [info] ccreq:4001b94c.copilotmd | markdown
+2026-08-19 22:49:19.331 [info] ccreq:dc0e1962.copilotmd | markdown
+2026-08-19 22:49:19.333 [warning] [relatedFiles] unknown language shellscript
+2026-08-19 22:49:19.364 [info] ccreq:5f218ebf.copilotmd | markdown
+2026-08-19 22:49:19.534 [info] ccreq:395636d1.copilotmd | markdown
+2026-08-19 22:49:19.555 [info] ccreq:00da2310.copilotmd | markdown
+2026-08-19 22:49:19.841 [info] [fetchCompletions] Request 81d957b5-7fa5-470c-a9a7-08ad70903697 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 498.46983799990267ms
+2026-08-19 22:49:19.883 [info] ccreq:89143812.copilotmd | markdown
+2026-08-19 22:49:19.988 [info] [fetchCompletions] Request 1014b217-2cd8-4643-9498-9ccf4ef8b2d5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 248.2597680001054ms
+2026-08-19 22:49:19.995 [info] ccreq:ca7a458e.copilotmd | markdown
+2026-08-19 22:49:20.133 [info] ccreq:349f9df4.copilotmd | markdown
+2026-08-19 22:49:20.146 [info] ccreq:ffa6d560.copilotmd | markdown
+2026-08-19 22:49:20.350 [info] ccreq:1c78a244.copilotmd | markdown
+2026-08-19 22:49:20.376 [info] ccreq:35605ee9.copilotmd | markdown
+2026-08-19 22:49:20.403 [info] [fetchCompletions] Request bedbe2f3-ca64-4090-bbf5-4acba3661ebf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 266.8857629999984ms
+2026-08-19 22:49:20.420 [info] ccreq:1582b074.copilotmd | markdown
+2026-08-19 22:49:20.745 [info] [fetchCompletions] Request 77a5376c-cc0d-4f0b-b3e3-e946bbb5ccf7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 322.0828100000508ms
+2026-08-19 22:49:20.865 [info] ccreq:079ee3c6.copilotmd | markdown
+2026-08-19 22:49:21.113 [info] [fetchCompletions] Request eebbcf2c-5c2d-46b1-af97-1e603eafd94a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 230.9502189999912ms
+2026-08-19 22:49:21.154 [info] ccreq:d3643245.copilotmd | markdown
+2026-08-19 22:49:21.166 [info] ccreq:cf68d4fd.copilotmd | markdown
+2026-08-19 22:49:21.180 [info] ccreq:bad31e84.copilotmd | markdown
+2026-08-19 22:49:21.416 [info] ccreq:92d8a0d7.copilotmd | markdown
+2026-08-19 22:49:21.439 [info] ccreq:0dd30a06.copilotmd | markdown
+2026-08-19 22:49:21.504 [info] [fetchCompletions] Request 158dc787-8024-420b-81f4-261ef156f4f2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 333.8393699999433ms
+2026-08-19 22:49:21.554 [info] ccreq:d02c9480.copilotmd | markdown
+2026-08-19 22:49:21.839 [info] [fetchCompletions] Request eb9529c9-ab96-456a-b8cc-834177b6640b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 281.2972539998591ms
+2026-08-19 22:49:21.934 [info] ccreq:dc4b2d6f.copilotmd | markdown
+2026-08-19 22:49:21.960 [info] ccreq:d0f9a08a.copilotmd | markdown
+2026-08-19 22:49:22.152 [info] ccreq:826ef466.copilotmd | markdown
+2026-08-19 22:49:22.176 [info] ccreq:acb7a247.copilotmd | markdown
+2026-08-19 22:49:22.179 [info] ccreq:6b158b96.copilotmd | markdown
+2026-08-19 22:49:22.368 [info] [fetchCompletions] Request 36e2b7ff-f1d9-4d3e-9f21-7fafd4a75e9b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 222.09304099995643ms
+2026-08-19 22:49:22.528 [info] ccreq:17939b22.copilotmd | markdown
+2026-08-19 22:49:22.585 [info] [fetchCompletions] Request 4d36c1b9-0e48-4264-bef9-10e3b8920a5d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 227.99650599993765ms
+2026-08-19 22:49:22.639 [info] ccreq:62de3cca.copilotmd | markdown
+2026-08-19 22:49:22.817 [info] ccreq:e5699d5e.copilotmd | markdown
+2026-08-19 22:49:22.824 [info] ccreq:5685329f.copilotmd | markdown
+2026-08-19 22:49:22.847 [info] ccreq:75f7f8e0.copilotmd | markdown
+2026-08-19 22:49:23.034 [info] ccreq:11d271e8.copilotmd | markdown
+2026-08-19 22:49:23.041 [info] [fetchCompletions] Request 0994cea0-2363-4e7d-abac-4dce028f6e7a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 208.24857100006193ms
+2026-08-19 22:49:23.045 [info] ccreq:94e98964.copilotmd | markdown
+2026-08-19 22:49:23.066 [info] ccreq:c9c46007.copilotmd | markdown
+2026-08-19 22:49:23.311 [info] [fetchCompletions] Request 87aea0ec-0331-4a57-86e2-957074c8ddd2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 239.98473399993964ms
+2026-08-19 22:49:23.349 [info] ccreq:db4077c6.copilotmd | markdown
+2026-08-19 22:49:23.916 [info] ccreq:9ca206ac.copilotmd | markdown
+2026-08-19 22:49:23.939 [info] ccreq:d6595875.copilotmd | markdown
+2026-08-19 22:49:24.046 [info] ccreq:01157ca9.copilotmd | markdown
+2026-08-19 22:49:24.070 [info] ccreq:fb7e406c.copilotmd | markdown
+2026-08-19 22:49:24.265 [info] [fetchCompletions] Request 4dc74579-c3da-4b52-a092-c1834ad6b7ca at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 322.8537869998254ms
+2026-08-19 22:49:24.361 [info] ccreq:524b8d94.copilotmd | markdown
+2026-08-19 22:49:24.526 [info] [fetchCompletions] Request 3bc5a452-0194-4a47-a604-5aa306728c87 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 272.79071999993175ms
+2026-08-19 22:49:24.565 [info] ccreq:57f1f82d.copilotmd | markdown
+2026-08-19 22:49:24.763 [info] [fetchCompletions] Request 42ea1369-e277-4c7a-8b46-f37f51664263 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 229.3275910001248ms
+2026-08-19 22:49:24.804 [info] ccreq:665277e0.copilotmd | markdown
+2026-08-19 22:49:43.419 [info] ccreq:e6bd6a3c.copilotmd | markdown
+2026-08-19 22:49:43.447 [info] ccreq:02e8f05a.copilotmd | markdown
+2026-08-19 22:49:43.625 [info] ccreq:2ba43ef8.copilotmd | markdown
+2026-08-19 22:49:43.647 [info] ccreq:098cdd26.copilotmd | markdown
+2026-08-19 22:49:43.932 [info] [fetchCompletions] Request c31443c2-22a7-4647-b32c-5b60fd00a911 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 281.0137700000778ms
+2026-08-19 22:49:43.965 [info] ccreq:51a90d4a.copilotmd | markdown
+2026-08-19 22:49:45.957 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:49:45.958 [info] request done: requestId: [c369ec55-1387-42c5-b5f3-7ff46051255d] model deployment ID: []
+2026-08-19 22:49:46.222 [info] ccreq:c6ae91eb.copilotmd | markdown
+2026-08-19 22:49:46.242 [info] ccreq:62af074b.copilotmd | markdown
+2026-08-19 22:49:46.314 [info] ccreq:f12cb9bd.copilotmd | success | nes-callisto-003 | 574ms | [XtabProvider]
+2026-08-19 22:49:46.487 [info] [fetchCompletions] Request 55a9be0e-9743-403d-a54b-5f9e6b74fd68 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 260.87697599991225ms
+2026-08-19 22:49:46.524 [info] ccreq:33aa0162.copilotmd | markdown
+2026-08-19 22:49:48.557 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:49:48.557 [info] request done: requestId: [9fe54332-1892-4a2e-982e-122baa569366] model deployment ID: []
+2026-08-19 22:49:48.562 [info] ccreq:3989c16c.copilotmd | success | nes-callisto-003 | 226ms | [XtabProvider]
+2026-08-19 22:49:49.049 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:49:49.050 [info] request done: requestId: [8fefa6cb-6bef-4a54-b4a9-0da66f30ed65] model deployment ID: []
+2026-08-19 22:49:49.194 [info] ccreq:9b6764de.copilotmd | success | copilot-suggestions-prod-euporie-03 | 626ms | [nes.nextCursorPosition]
+2026-08-19 22:49:49.441 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:49:49.442 [info] request done: requestId: [9fe54332-1892-4a2e-982e-122baa569366] model deployment ID: []
+2026-08-19 22:49:49.449 [info] ccreq:ffcafedc.copilotmd | success | nes-callisto-003 | 238ms | [XtabProvider]
+2026-08-19 22:50:19.802 [info] ccreq:b09980e6.copilotmd | markdown
+2026-08-19 22:50:19.818 [info] ccreq:e73fb956.copilotmd | markdown
+2026-08-19 22:50:19.965 [info] ccreq:3e96eba1.copilotmd | markdown
+2026-08-19 22:50:19.972 [info] ccreq:d21b67a5.copilotmd | markdown
+2026-08-19 22:50:20.167 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:50:20.168 [info] request done: requestId: [836b192f-9456-4f2c-bc82-dadc23e49a43] model deployment ID: []
+2026-08-19 22:50:20.197 [info] ccreq:d25d93fe.copilotmd | markdown
+2026-08-19 22:50:20.205 [info] ccreq:d81ea3b3.copilotmd | markdown
+2026-08-19 22:50:20.479 [info] ccreq:04b353b3.copilotmd | success | nes-callisto-003 | 565ms | [XtabProvider]
+2026-08-19 22:50:20.806 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:50:20.807 [info] request done: requestId: [7e28779a-e816-42b3-808d-af1fba1ecc55] model deployment ID: []
+2026-08-19 22:50:20.812 [info] ccreq:fde77d77.copilotmd | success | nes-callisto-003 | 229ms | [XtabProvider]
+2026-08-19 22:50:21.300 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:50:21.301 [info] request done: requestId: [94993d7a-737a-4401-ab2e-dc4848b5db67] model deployment ID: []
+2026-08-19 22:50:21.435 [info] ccreq:e7c16257.copilotmd | success | copilot-suggestions-prod-euporie-03 | 618ms | [nes.nextCursorPosition]
+2026-08-19 22:50:21.677 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:50:21.677 [info] request done: requestId: [7e28779a-e816-42b3-808d-af1fba1ecc55] model deployment ID: []
+2026-08-19 22:50:21.682 [info] ccreq:b91a901c.copilotmd | success | nes-callisto-003 | 231ms | [XtabProvider]
+2026-08-19 22:50:46.409 [info] ccreq:1281e086.copilotmd | markdown
+2026-08-19 22:50:46.442 [info] ccreq:278e4d8e.copilotmd | markdown
+2026-08-19 22:50:46.682 [info] [fetchCompletions] Request ce2f2e8b-3af5-4bfc-9461-04fdbd511232 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 265.35089999996126ms
+2026-08-19 22:50:46.715 [info] ccreq:22e589a0.copilotmd | markdown
+2026-08-19 22:50:47.779 [info] ccreq:0f009f5f.copilotmd | markdown
+2026-08-19 22:50:47.810 [info] ccreq:8f8432ca.copilotmd | markdown
+2026-08-19 22:50:48.097 [info] ccreq:b1cce3d7.copilotmd | markdown
+2026-08-19 22:50:48.121 [info] ccreq:834f6d94.copilotmd | markdown
+2026-08-19 22:50:48.131 [info] [fetchCompletions] Request b73b31d8-3023-42bd-b1eb-66db95f6be35 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 343.9287000000477ms
+2026-08-19 22:50:48.135 [info] ccreq:e0e6368c.copilotmd | markdown
+2026-08-19 22:50:48.399 [info] [fetchCompletions] Request 9dc13359-cb87-4994-a361-72baf19fa43e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 257.50319700012915ms
+2026-08-19 22:50:48.445 [info] ccreq:ba0cf5a3.copilotmd | markdown
+2026-08-19 22:50:55.342 [info] ccreq:e0b676de.copilotmd | markdown
+2026-08-19 22:50:55.652 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:50:55.653 [info] request done: requestId: [46798d75-3bd3-4c78-96e4-8a684c348a9e] model deployment ID: []
+2026-08-19 22:50:55.990 [info] ccreq:e5688723.copilotmd | success | nes-callisto-003 | 561ms | [XtabProvider]
+2026-08-19 22:50:56.484 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:50:56.485 [info] request done: requestId: [0e8f03fa-3276-4793-82e9-2b49744f7a29] model deployment ID: []
+2026-08-19 22:50:56.616 [info] ccreq:d01a21e6.copilotmd | success | copilot-suggestions-prod-euporie-03 | 621ms | [nes.nextCursorPosition]
+2026-08-19 22:50:56.906 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:50:56.906 [info] request done: requestId: [46798d75-3bd3-4c78-96e4-8a684c348a9e] model deployment ID: []
+2026-08-19 22:50:56.911 [info] ccreq:d2a9a459.copilotmd | success | nes-callisto-003 | 278ms | [XtabProvider]
+2026-08-19 22:50:59.782 [info] ccreq:6b3020ab.copilotmd | markdown
+2026-08-19 22:50:59.807 [info] ccreq:f7cf2c3f.copilotmd | markdown
+2026-08-19 22:51:00.123 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:00.124 [info] request done: requestId: [f5321ca4-c09d-4e9f-99a6-cb32c1e8ed08] model deployment ID: []
+2026-08-19 22:51:00.129 [info] ccreq:081fae8b.copilotmd | success | nes-callisto-003 | 229ms | [XtabProvider]
+2026-08-19 22:51:00.142 [info] [fetchCompletions] Request 0ade5e07-2c40-4de7-8e82-f5999c25fc33 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 331.4652140000835ms
+2026-08-19 22:51:00.178 [info] ccreq:cb3ef1c0.copilotmd | markdown
+2026-08-19 22:51:00.447 [info] ccreq:795a5d7b.copilotmd | markdown
+2026-08-19 22:51:01.698 [info] ccreq:5f0d9b13.copilotmd | markdown
+2026-08-19 22:51:02.781 [info] ccreq:31c2ae75.copilotmd | markdown
+2026-08-19 22:51:02.788 [info] ccreq:7668a821.copilotmd | cancelled | copilot-suggestions-prod-euporie-03 | 2653ms | [nes.nextCursorPosition]
+2026-08-19 22:51:03.150 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:03.150 [info] request done: requestId: [b645e665-61d3-4871-be79-88c3d3f15f0a] model deployment ID: []
+2026-08-19 22:51:03.156 [info] ccreq:00de19e6.copilotmd | success | nes-callisto-003 | 281ms | [XtabProvider]
+2026-08-19 22:51:03.590 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:03.593 [info] request done: requestId: [0a8d4541-2962-44d5-a7c4-560bfa15f3a9] model deployment ID: []
+2026-08-19 22:51:03.594 [info] ccreq:d5e2d4aa.copilotmd | success | copilot-suggestions-prod-euporie-03 | 432ms | [nes.nextCursorPosition]
+2026-08-19 22:51:03.839 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:03.840 [info] request done: requestId: [b645e665-61d3-4871-be79-88c3d3f15f0a] model deployment ID: []
+2026-08-19 22:51:03.844 [info] ccreq:14308460.copilotmd | success | nes-callisto-003 | 232ms | [XtabProvider]
+2026-08-19 22:51:04.342 [info] ccreq:4fbbe8ef.copilotmd | markdown
+2026-08-19 22:51:04.362 [info] ccreq:a34a11d4.copilotmd | markdown
+2026-08-19 22:51:04.682 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:04.683 [info] request done: requestId: [0c82d8e8-ad94-46a9-bc52-ee5daeef2e4f] model deployment ID: []
+2026-08-19 22:51:04.689 [info] ccreq:8592aa0a.copilotmd | success | nes-callisto-003 | 237ms | [XtabProvider]
+2026-08-19 22:51:04.962 [info] ccreq:8b47596e.copilotmd | markdown
+2026-08-19 22:51:05.086 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:05.090 [info] request done: requestId: [eff071c9-69fc-49fb-8889-389e095cc3fc] model deployment ID: []
+2026-08-19 22:51:05.091 [info] ccreq:bf7846cc.copilotmd | success | copilot-suggestions-prod-euporie-03 | 396ms | [nes.nextCursorPosition]
+2026-08-19 22:51:05.183 [info] ccreq:71e147df.copilotmd | markdown
+2026-08-19 22:51:05.375 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:05.376 [info] request done: requestId: [0c82d8e8-ad94-46a9-bc52-ee5daeef2e4f] model deployment ID: []
+2026-08-19 22:51:05.380 [info] ccreq:9080ac36.copilotmd | success | nes-callisto-003 | 274ms | [XtabProvider]
+2026-08-19 22:51:05.417 [info] ccreq:c2e79c54.copilotmd | markdown
+2026-08-19 22:51:05.560 [info] ccreq:ce89d1ff.copilotmd | markdown
+2026-08-19 22:51:05.700 [info] ccreq:bd07074d.copilotmd | markdown
+2026-08-19 22:51:05.882 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:05.882 [info] request done: requestId: [45b3a163-4e6d-4550-b0a9-8d055398b174] model deployment ID: []
+2026-08-19 22:51:05.888 [info] ccreq:f069de10.copilotmd | success | nes-callisto-003 | 233ms | [XtabProvider]
+2026-08-19 22:51:06.301 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:06.305 [info] request done: requestId: [9e463f31-0ab6-48b3-8dd9-25541d00535f] model deployment ID: []
+2026-08-19 22:51:06.306 [info] ccreq:08230ebd.copilotmd | success | copilot-suggestions-prod-euporie-03 | 413ms | [nes.nextCursorPosition]
+2026-08-19 22:51:06.557 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:06.561 [info] request done: requestId: [45b3a163-4e6d-4550-b0a9-8d055398b174] model deployment ID: []
+2026-08-19 22:51:06.563 [info] ccreq:5200c7d7.copilotmd | success | nes-callisto-003 | 240ms | [XtabProvider]
+2026-08-19 22:51:06.569 [info] ccreq:abccf111.copilotmd | markdown
+2026-08-19 22:51:06.595 [info] ccreq:9a4f9f30.copilotmd | markdown
+2026-08-19 22:51:06.841 [info] [fetchCompletions] Request 929044e7-c227-4fe3-90a5-b7657adcefd1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 238.53250800003298ms
+2026-08-19 22:51:06.890 [info] ccreq:a7677018.copilotmd | markdown
+2026-08-19 22:51:06.917 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:06.918 [info] request done: requestId: [8104c9bc-91ed-4c2b-8879-cb0504e425bf] model deployment ID: []
+2026-08-19 22:51:06.922 [info] ccreq:27706325.copilotmd | success | nes-callisto-003 | 237ms | [XtabProvider]
+2026-08-19 22:51:07.301 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:07.304 [info] request done: requestId: [a78d7af0-e720-47bc-a6cc-e49555d8405d] model deployment ID: []
+2026-08-19 22:51:07.306 [info] ccreq:f005fa85.copilotmd | success | copilot-suggestions-prod-euporie-03 | 376ms | [nes.nextCursorPosition]
+2026-08-19 22:51:07.589 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:07.590 [info] request done: requestId: [8104c9bc-91ed-4c2b-8879-cb0504e425bf] model deployment ID: []
+2026-08-19 22:51:07.595 [info] ccreq:c53eb185.copilotmd | success | nes-callisto-003 | 274ms | [XtabProvider]
+2026-08-19 22:51:11.227 [info] ccreq:a43e78da.copilotmd | markdown
+2026-08-19 22:51:12.042 [info] ccreq:43967f43.copilotmd | markdown
+2026-08-19 22:51:12.379 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:12.383 [info] request done: requestId: [78adcf0d-1f3a-4ab7-8133-7f3a8e5ae95a] model deployment ID: []
+2026-08-19 22:51:12.385 [info] ccreq:09b1b9bd.copilotmd | success | nes-callisto-003 | 254ms | [XtabProvider]
+2026-08-19 22:51:12.721 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:12.724 [info] request done: requestId: [2adcf74f-1502-4479-8cfa-4a8e7e2c866f] model deployment ID: []
+2026-08-19 22:51:12.725 [info] ccreq:f1fa9695.copilotmd | success | copilot-suggestions-prod-euporie-03 | 335ms | [nes.nextCursorPosition]
+2026-08-19 22:51:12.961 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:12.964 [info] request done: requestId: [78adcf0d-1f3a-4ab7-8133-7f3a8e5ae95a] model deployment ID: []
+2026-08-19 22:51:12.965 [info] ccreq:e10c88a6.copilotmd | success | nes-callisto-003 | 224ms | [XtabProvider]
+2026-08-19 22:51:14.749 [info] ccreq:ddf433f9.copilotmd | markdown
+2026-08-19 22:51:14.956 [info] ccreq:7a1f41d0.copilotmd | markdown
+2026-08-19 22:51:15.060 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:15.061 [info] request done: requestId: [62a7a68d-079b-4001-a4a5-3a4916084899] model deployment ID: []
+2026-08-19 22:51:15.065 [info] ccreq:602d0eda.copilotmd | success | nes-callisto-003 | 219ms | [XtabProvider]
+2026-08-19 22:51:15.144 [info] ccreq:16944a23.copilotmd | markdown
+2026-08-19 22:51:15.521 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:15.525 [info] request done: requestId: [f0b1e3b5-e71f-4bae-ba18-1272ccd68b64] model deployment ID: []
+2026-08-19 22:51:15.526 [info] ccreq:917ba43b.copilotmd | success | copilot-suggestions-prod-euporie-03 | 456ms | [nes.nextCursorPosition]
+2026-08-19 22:51:15.812 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:15.815 [info] request done: requestId: [62a7a68d-079b-4001-a4a5-3a4916084899] model deployment ID: []
+2026-08-19 22:51:15.816 [info] ccreq:4aed2346.copilotmd | success | nes-callisto-003 | 275ms | [XtabProvider]
+2026-08-19 22:51:16.123 [info] ccreq:3d63c6d9.copilotmd | markdown
+2026-08-19 22:51:16.278 [info] ccreq:a6471b91.copilotmd | markdown
+2026-08-19 22:51:16.431 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:16.431 [info] request done: requestId: [413de109-093c-4420-84a7-a1dc87373bb7] model deployment ID: []
+2026-08-19 22:51:16.436 [info] ccreq:44139193.copilotmd | success | nes-callisto-003 | 223ms | [XtabProvider]
+2026-08-19 22:51:16.884 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:16.886 [info] request done: requestId: [1a4c4a72-cc1d-4feb-8bcd-ad5b27e61b5b] model deployment ID: []
+2026-08-19 22:51:16.887 [info] ccreq:96efa621.copilotmd | success | copilot-suggestions-prod-euporie-03 | 448ms | [nes.nextCursorPosition]
+2026-08-19 22:51:17.105 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:17.107 [info] request done: requestId: [413de109-093c-4420-84a7-a1dc87373bb7] model deployment ID: []
+2026-08-19 22:51:17.107 [info] ccreq:339e0eac.copilotmd | success | nes-callisto-003 | 215ms | [XtabProvider]
+2026-08-19 22:51:17.379 [info] ccreq:703b00b4.copilotmd | markdown
+2026-08-19 22:51:17.389 [info] ccreq:b44583ed.copilotmd | markdown
+2026-08-19 22:51:17.728 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:17.729 [info] request done: requestId: [c94016b2-d416-49d5-9310-07821c89fc4e] model deployment ID: []
+2026-08-19 22:51:17.734 [info] ccreq:c9c5cfd3.copilotmd | success | nes-callisto-003 | 247ms | [XtabProvider]
+2026-08-19 22:51:17.831 [info] ccreq:e720596e.copilotmd | markdown
+2026-08-19 22:51:18.031 [info] ccreq:210a71ef.copilotmd | markdown
+2026-08-19 22:51:18.195 [info] ccreq:0a49c89e.copilotmd | markdown
+2026-08-19 22:51:18.228 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:18.232 [info] request done: requestId: [5bd4104c-0fb0-4ff2-a393-726eb0f305ff] model deployment ID: []
+2026-08-19 22:51:18.233 [info] ccreq:0a5fc193.copilotmd | success | copilot-suggestions-prod-euporie-03 | 494ms | [nes.nextCursorPosition]
+2026-08-19 22:51:18.346 [info] ccreq:39a23b26.copilotmd | markdown
+2026-08-19 22:51:18.472 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:18.472 [info] request done: requestId: [c94016b2-d416-49d5-9310-07821c89fc4e] model deployment ID: []
+2026-08-19 22:51:18.475 [info] ccreq:239a535a.copilotmd | success | nes-callisto-003 | 228ms | [XtabProvider]
+2026-08-19 22:51:18.554 [info] ccreq:9f5c0b39.copilotmd | markdown
+2026-08-19 22:51:18.922 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:18.922 [info] request done: requestId: [cfe46950-f494-483d-9e64-09b187bc8a5a] model deployment ID: []
+2026-08-19 22:51:18.926 [info] ccreq:0797c8c4.copilotmd | success | nes-callisto-003 | 277ms | [XtabProvider]
+2026-08-19 22:51:19.374 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:19.377 [info] request done: requestId: [4266deed-e55c-4cd2-b06b-dae3a7b1d9f6] model deployment ID: []
+2026-08-19 22:51:19.378 [info] ccreq:62f5df7f.copilotmd | success | copilot-suggestions-prod-euporie-03 | 448ms | [nes.nextCursorPosition]
+2026-08-19 22:51:19.673 [info] message 0 returned. finish reason: [stop]
+2026-08-19 22:51:19.675 [info] request done: requestId: [cfe46950-f494-483d-9e64-09b187bc8a5a] model deployment ID: []
+2026-08-19 22:51:19.675 [info] ccreq:eb7a974e.copilotmd | success | nes-callisto-003 | 280ms | [XtabProvider]

@@ -1,0 +1,102 @@
+2026-08-11 22:46:08.406 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-08-11 22:46:08.969 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-08-11 22:46:09.045 [info] Started local extension host with pid 36786.
+2026-08-11 22:46:09.168 [info] Started initializing default profile extensions in extensions installation folder. file:///home/asuna/.vscode/extensions
+2026-08-11 22:46:09.342 [info] [AgentHost:renderer] Protocol connection established; clientId=95358d78-3569-4034-aa50-3de895b22e7e
+2026-08-11 22:46:09.451 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/asuna/.vscode/extensions
+2026-08-11 22:46:09.476 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-11 22:46:10.108 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-11 22:46:10.846 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-08-11 22:46:11.250 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.257 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.263 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.293 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.298 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.306 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.307 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.307 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.308 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.308 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.309 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.310 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.310 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.313 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.314 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.315 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.316 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.316 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.317 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.318 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.318 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.319 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.320 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.321 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.321 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.322 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.322 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.323 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.323 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.324 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.324 [info] [AgentHost] No token resolved for resource: https://api.github.com
+2026-08-11 22:46:11.326 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.326 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.327 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.327 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.328 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.336 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.336 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.337 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:11.337 [info] [AgentHost] No token resolved for resource: https://api.github.com/repos
+2026-08-11 22:46:12.459 [info] [perf] Render performance baseline is 222ms
+2026-08-11 22:46:12.471 [error] [Extension Host] (node:36786) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-08-11 22:46:15.109 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-11 22:47:10.337 [warning] [DefaultAccount] Managed settings fetch returned non-success status 404; falling back to local-only policy
+2026-08-11 22:47:10.844 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-08-11 22:47:11.650 [error] [Extension Host] (node:36786) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-08-11 22:47:11.719 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-08-11 22:47:11.916 [error] MainThreadChatAgents2#$updateAgent: No agent with handle 2 registered
+2026-08-11 22:47:12.228 [error] chatParticipant must be declared in package.json: claude-code
+2026-08-11 22:47:13.198 [warning] [LM] No provider registered for vendor anthropic
+2026-08-11 22:47:13.199 [warning] [LM] No provider registered for vendor anthropic
+2026-08-11 22:47:13.199 [warning] [LM] No provider registered for vendor anthropic
+2026-08-11 22:47:13.200 [warning] [LM] No provider registered for vendor xai
+2026-08-11 22:47:13.200 [warning] [LM] No provider registered for vendor xai
+2026-08-11 22:47:13.201 [warning] [LM] No provider registered for vendor xai
+2026-08-11 22:47:13.201 [warning] [LM] No provider registered for vendor gemini
+2026-08-11 22:47:13.201 [warning] [LM] No provider registered for vendor gemini
+2026-08-11 22:47:13.202 [warning] [LM] No provider registered for vendor gemini
+2026-08-11 22:47:13.203 [warning] [LM] No provider registered for vendor openrouter
+2026-08-11 22:47:13.203 [warning] [LM] No provider registered for vendor openrouter
+2026-08-11 22:47:13.204 [warning] [LM] No provider registered for vendor openrouter
+2026-08-11 22:47:13.204 [warning] [LM] No provider registered for vendor openai
+2026-08-11 22:47:13.205 [warning] [LM] No provider registered for vendor openai
+2026-08-11 22:47:13.206 [warning] [LM] No provider registered for vendor openai
+2026-08-11 22:47:13.206 [warning] [LM] No provider registered for vendor ollama
+2026-08-11 22:47:13.207 [warning] [LM] No provider registered for vendor ollama
+2026-08-11 22:47:13.208 [warning] [LM] No provider registered for vendor ollama
+2026-08-11 22:47:13.208 [warning] [LM] No provider registered for vendor customoai
+2026-08-11 22:47:13.209 [warning] [LM] No provider registered for vendor customoai
+2026-08-11 22:47:13.210 [warning] [LM] No provider registered for vendor customoai
+2026-08-11 22:47:13.211 [warning] [LM] No provider registered for vendor customendpoint
+2026-08-11 22:47:13.211 [warning] [LM] No provider registered for vendor customendpoint
+2026-08-11 22:47:13.212 [warning] [LM] No provider registered for vendor customendpoint
+2026-08-11 22:47:13.212 [warning] [LM] No provider registered for vendor azure
+2026-08-11 22:47:13.213 [warning] [LM] No provider registered for vendor azure
+2026-08-11 22:47:13.214 [warning] [LM] No provider registered for vendor azure
+2026-08-11 22:49:44.049 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'
+2026-08-11 22:49:44.049 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-08-11 22:49:44.050 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-08-11 22:49:44.766 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-08-11 22:49:44.952 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-08-11 22:49:44.994 [info] [AgentHost:renderer] Protocol connection established; clientId=c11fe4f1-3c64-4726-a55e-d2afacc912ed
+2026-08-11 22:49:45.000 [info] Started local extension host with pid 42599.
+2026-08-11 22:49:45.234 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-11 22:49:45.495 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-11 22:49:46.250 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-08-11 22:49:46.557 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-08-11 22:49:46.564 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-08-11 22:49:47.734 [error] [Extension Host] (node:42599) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-08-11 22:49:47.985 [info] [perf] Render performance baseline is 172ms
+2026-08-11 22:49:50.232 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false

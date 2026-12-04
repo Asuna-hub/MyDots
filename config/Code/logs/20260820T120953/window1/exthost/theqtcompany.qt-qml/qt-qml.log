@@ -1,0 +1,32 @@
+2026-08-20 12:09:57.609 [info] [installer] Installer initialized with path: /home/asuna/.config/Code/User/globalStorage/theqtcompany.qt-qml/qmlls
+2026-08-20 12:09:57.609 [info] [project] Creating project:/home/asuna/.config/quickshell
+2026-08-20 12:09:57.609 [info] [qmlls-queue] Enqueueing start operation
+2026-08-20 12:09:57.609 [info] [qmlls] Fetching release information
+2026-08-20 12:09:57.609 [info] [qmlls-queue] Processing start operation
+2026-08-20 12:09:57.609 [info] [qmlls] Starting QML Language Server with:-E
+2026-08-20 12:09:57.609 [info] [qmlls-queue] Completed start operation
+2026-08-20 12:09:57.609 [error] [qmlls] LanguageClient has failed to start with /home/asuna/.config/Code/User/globalStorage/theqtcompany.qt-qml/qmlls/files/qmlls
+2026-08-20 12:09:59.289 [info] [installer] Fetched release info from: https://qtccache.qt.io/QMLLS/LatestRelease
+2026-08-20 12:09:59.310 [info] [installer] Selected asset: qmllanguageserver-linux-x64-0.7.zip
+2026-08-20 12:09:59.322 [info] [qmlls] Status Check: Found, but not executable
+2026-08-20 12:10:06.965 [info] [qmlls] Updating QML language server
+2026-08-20 12:10:06.966 [info] [qmlls] Stopping QML language server to install new version
+2026-08-20 12:10:06.966 [info] [qmlls-queue] Enqueueing stop operation
+2026-08-20 12:10:06.967 [info] [qmlls-queue] Processing stop operation
+2026-08-20 12:10:06.967 [info] [qmlls-queue] Completed stop operation
+2026-08-20 12:10:06.967 [info] [qmlls] Installing: qmllanguageserver-linux-x64-0.7.zip, 0.7
+2026-08-20 12:10:06.967 [info] [qmlls-queue] Enqueueing install operation
+2026-08-20 12:10:06.970 [info] [qmlls-queue] Processing install operation
+2026-08-20 12:10:06.970 [info] [installer] Downloading from: https://github.com/TheQtCompanyRnD/qmlls-workflow/releases/download/0.7/qmllanguageserver-linux-x64-0.7.zip
+2026-08-20 12:10:09.038 [info] [installer] Removing existing installation: /home/asuna/.config/Code/User/globalStorage/theqtcompany.qt-qml/qmlls/files
+2026-08-20 12:10:09.039 [info] [installer] Unzipping to: /home/asuna/.config/Code/User/globalStorage/theqtcompany.qt-qml/qmlls/files
+2026-08-20 12:10:09.280 [info] [installer] QML language server installed to: /home/asuna/.config/Code/User/globalStorage/theqtcompany.qt-qml/qmlls/files/qmlls
+2026-08-20 12:10:09.280 [info] [qmlls-queue] Completed install operation
+2026-08-20 12:10:09.280 [info] [qmlls] Installation done
+2026-08-20 12:10:09.280 [info] [qmlls-queue] Enqueueing start operation
+2026-08-20 12:10:09.280 [info] [qmlls-queue] Processing start operation
+2026-08-20 12:10:09.284 [info] [qmlls] Starting QML Language Server with:-E
+2026-08-20 12:10:09.284 [info] [qmlls-queue] Completed start operation
+2026-08-20 12:10:09.302 [error] [qmlls] LanguageClient has failed to start with /home/asuna/.config/Code/User/globalStorage/theqtcompany.qt-qml/qmlls/files/qmlls
+2026-08-20 13:01:10.519 [info] [extension] Deactivating qt-qml
+2026-08-20 13:01:10.519 [info] [project] Disposing project:/home/asuna/.config/quickshell

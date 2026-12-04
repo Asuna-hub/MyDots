@@ -1,0 +1,13 @@
+2026-08-19 01:13:03.365 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-08-19 01:13:03.711 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-08-19 01:13:03.944 [info] Started local extension host with pid 83845.
+2026-08-19 01:13:04.424 [info] [AgentHost:renderer] Protocol connection established; clientId=addc08ee-a8fd-4f36-a25f-1df5ac717c76
+2026-08-19 01:13:04.727 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-19 01:13:05.887 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-19 01:13:06.336 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-08-19 01:13:07.254 [info] [perf] Render performance baseline is 36ms
+2026-08-19 01:13:07.637 [error] [Extension Host] (node:83845) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-08-19 01:13:10.409 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-08-19 01:13:10.434 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-08-19 01:13:10.888 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
